@@ -4,24 +4,21 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
-      "tag": "🇺🇦 乌克兰 (Ukraine) 01 - dwt",
-      "server": "104.21.44.113",
+      "type": "vless",
+      "tag": "🌐 其他地区 (Other) 01 - dwt",
+      "server": "104.16.10.135",
       "server_port": 443,
-      "password": "963A4918-A630-29DA-A873-093CDF8AD784",
+      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
       "tls": {
         "enabled": true,
-        "server_name": "bitter-math-4364.vpnetwork3567.workers.dev",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ]
+        "server_name": "jp3.yohototo.top",
+        "insecure": false
       },
       "transport": {
         "type": "ws",
-        "path": "/",
+        "path": "/tyxyws",
         "headers": {
-          "Host": "bitter-math-4364.vpnetwork3567.workers.dev"
+          "Host": "jp3.yohototo.top"
         }
       }
     },
@@ -30,14 +27,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇦 乌克兰 (Ukraine) 01 - dwt"
+        "🌐 其他地区 (Other) 01 - dwt"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇦 乌克兰 (Ukraine) 01 - dwt"
+        "🌐 其他地区 (Other) 01 - dwt"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

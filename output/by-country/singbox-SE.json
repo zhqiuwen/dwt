@@ -14,6 +14,19 @@
     {
       "type": "vmess",
       "tag": "🇸🇪 瑞典 (Sweden) 02 - dwt",
+      "server": "138.199.55.230",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇪 瑞典 (Sweden) 03 - dwt",
       "server": "62.93.166.184",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -26,48 +39,18 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 03 - dwt",
-      "server": "2.26.124.209",
-      "server_port": 443,
-      "uuid": "848951d4-c5a5-484c-897d-d777929bcdc2",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "gateway.icloud.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "aykMwW19tGa685HLa9yI8FDTH567ovT4KipCSUHEySk",
-          "short_id": "54325343"
-        }
-      }
-    },
-    {
-      "type": "vmess",
       "tag": "🇸🇪 瑞典 (Sweden) 04 - dwt",
-      "server": "138.199.55.230",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 05 - dwt",
       "server": "138.124.86.230",
       "server_port": 48115,
       "uuid": "b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b",
       "tls": {
         "enabled": true,
         "server_name": "138-124-86-230.sslip.io",
-        "insecure": false
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
       },
       "transport": {
         "type": "grpc",
@@ -76,7 +59,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 06 - dwt",
+      "tag": "🇸🇪 瑞典 (Sweden) 05 - dwt",
       "server": "5.178.109.174",
       "server_port": 14430,
       "uuid": "80de563a-cac8-40ea-8cb0-4cb082dd92f9",
@@ -89,23 +72,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 07 - dwt",
-      "server": "188.225.77.71",
-      "server_port": 443,
-      "uuid": "faf6b8af-e741-4ef5-b1e2-25a3f413cc8e",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "spb2.b2ai.top",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -114,9 +80,7 @@
         "🇸🇪 瑞典 (Sweden) 02 - dwt",
         "🇸🇪 瑞典 (Sweden) 03 - dwt",
         "🇸🇪 瑞典 (Sweden) 04 - dwt",
-        "🇸🇪 瑞典 (Sweden) 05 - dwt",
-        "🇸🇪 瑞典 (Sweden) 06 - dwt",
-        "🇸🇪 瑞典 (Sweden) 07 - dwt"
+        "🇸🇪 瑞典 (Sweden) 05 - dwt"
       ]
     },
     {
@@ -127,9 +91,7 @@
         "🇸🇪 瑞典 (Sweden) 02 - dwt",
         "🇸🇪 瑞典 (Sweden) 03 - dwt",
         "🇸🇪 瑞典 (Sweden) 04 - dwt",
-        "🇸🇪 瑞典 (Sweden) 05 - dwt",
-        "🇸🇪 瑞典 (Sweden) 06 - dwt",
-        "🇸🇪 瑞典 (Sweden) 07 - dwt"
+        "🇸🇪 瑞典 (Sweden) 05 - dwt"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
