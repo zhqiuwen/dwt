@@ -7,17 +7,17 @@
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 01 - dwt",
       "server": "217.30.10.44",
-      "server_port": 9095,
+      "server_port": 9063,
       "method": "aes-256-cfb",
-      "password": "N7j3pdTYkKmsy8CR"
+      "password": "aQqJbtwFGcCCaeL3"
     },
     {
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 02 - dwt",
       "server": "217.30.10.44",
-      "server_port": 9042,
+      "server_port": 9062,
       "method": "aes-256-cfb",
-      "password": "S7KwUu7yBy58S3Ga"
+      "password": "tkhHVxxfM2QErBWe"
     },
     {
       "type": "shadowsocks",
@@ -31,41 +31,89 @@
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 04 - dwt",
       "server": "217.30.10.44",
-      "server_port": 9006,
-      "method": "aes-256-cfb",
-      "password": "FAdUvMJUq5vDgKEq"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 (Poland) 05 - dwt",
-      "server": "217.30.10.44",
       "server_port": 9076,
       "method": "aes-256-cfb",
       "password": "S2zDyyPcmZN2h8EC"
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 05 - dwt",
+      "server": "201.58.178.207",
+      "server_port": 443,
+      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "lesson2.schoolpizorbz.xyz",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "S8sWDQftwzUiNredawkRmbDxar70w2uX3y1EJISvQBo",
+          "short_id": "fd417540c0fab072"
+        }
+      }
+    },
+    {
+      "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 06 - dwt",
-      "server": "217.30.10.44",
-      "server_port": 9063,
-      "method": "aes-256-cfb",
-      "password": "aQqJbtwFGcCCaeL3"
+      "server": "45.194.66.177",
+      "server_port": 443,
+      "uuid": "352a250d-080b-47b5-b7db-f9f8fa31c551",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "31tawwo0.virtual-network.lol",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 07 - dwt",
-      "server": "217.30.10.44",
-      "server_port": 9052,
-      "method": "aes-256-cfb",
-      "password": "jt2ekBNc9HuVtm2a"
+      "server": "201.58.178.197",
+      "server_port": 443,
+      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "lesson4.schoolpizorbz.xyz",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "EUuZAVtneL8O7MgjETmHvOyInaxqJu2RD6hiFQdDPwk",
+          "short_id": "0df067145606c0b0"
+        }
+      }
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 08 - dwt",
-      "server": "217.30.10.44",
-      "server_port": 9062,
-      "method": "aes-256-cfb",
-      "password": "tkhHVxxfM2QErBWe"
+      "server": "82.118.22.161",
+      "server_port": 443,
+      "uuid": "05488656-d4bf-4634-8b2e-e4ff5a56c7e2",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E",
+          "short_id": "fa3ea655619a3e78"
+        }
+      }
     },
     {
       "type": "vless",
@@ -91,66 +139,7 @@
     {
       "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 10 - dwt",
-      "server": "45.194.66.177",
-      "server_port": 443,
-      "uuid": "352a250d-080b-47b5-b7db-f9f8fa31c551",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "31tawwo0.virtual-network.lol",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 11 - dwt",
-      "server": "201.58.178.197",
-      "server_port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "lesson4.schoolpizorbz.xyz",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "EUuZAVtneL8O7MgjETmHvOyInaxqJu2RD6hiFQdDPwk",
-          "short_id": "0df067145606c0b0"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 12 - dwt",
-      "server": "177.202.76.30",
-      "server_port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "lesson14.schoolpizorbz.xyz",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "G465rpA3czwxSTrjkcl0KK6HohO5G8do2MxjcRbULSA",
-          "short_id": "d52f9a703c9bf2d9"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 13 - dwt",
-      "server": "201.58.178.236",
+      "server": "lesson1.schoolpizorbz.xyz",
       "server_port": 443,
       "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
       "flow": "xtls-rprx-vision",
@@ -170,22 +159,43 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 14 - dwt",
-      "server": "150.251.113.34",
+      "tag": "🇵🇱 波兰 (Poland) 11 - dwt",
+      "server": "go-obsh-auto-drun.keno.su",
       "server_port": 443,
-      "uuid": "d7d724b5-17ce-4f3c-877d-dfbf0f07afa1",
+      "uuid": "5a9af404-4b34-4f21-a6b3-5cf506579722",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "go-obsh-auto-drun.keno.su",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8",
-          "short_id": "150a627d15154cf2"
+          "public_key": "-r5xcA3iTzAf63kkb0VIILrLHH1VUq550pFZ-M74Jlc",
+          "short_id": "de"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 12 - dwt",
+      "server": "lesson14.schoolpizorbz.xyz",
+      "server_port": 443,
+      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "lesson14.schoolpizorbz.xyz",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "G465rpA3czwxSTrjkcl0KK6HohO5G8do2MxjcRbULSA",
+          "short_id": "d52f9a703c9bf2d9"
         }
       }
     },
@@ -205,9 +215,7 @@
         "🇵🇱 波兰 (Poland) 09 - dwt",
         "🇵🇱 波兰 (Poland) 10 - dwt",
         "🇵🇱 波兰 (Poland) 11 - dwt",
-        "🇵🇱 波兰 (Poland) 12 - dwt",
-        "🇵🇱 波兰 (Poland) 13 - dwt",
-        "🇵🇱 波兰 (Poland) 14 - dwt"
+        "🇵🇱 波兰 (Poland) 12 - dwt"
       ]
     },
     {
@@ -225,9 +233,7 @@
         "🇵🇱 波兰 (Poland) 09 - dwt",
         "🇵🇱 波兰 (Poland) 10 - dwt",
         "🇵🇱 波兰 (Poland) 11 - dwt",
-        "🇵🇱 波兰 (Poland) 12 - dwt",
-        "🇵🇱 波兰 (Poland) 13 - dwt",
-        "🇵🇱 波兰 (Poland) 14 - dwt"
+        "🇵🇱 波兰 (Poland) 12 - dwt"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
