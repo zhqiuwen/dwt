@@ -5,21 +5,14 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇮🇩 印尼 (Indonesia) 01 - dwt",
-      "server": "110.232.84.214",
+      "tag": "🇦🇺 澳大利亚 (Australia) 01 - dwt",
+      "server": "82.117.225.12",
       "server_port": 443,
-      "uuid": "c3d91e48-6d7c-406d-aea3-b99c575dcd80",
+      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
       "tls": {
         "enabled": true,
-        "server_name": "id1vpn.jagoanip.my.id",
+        "server_name": "kuruish.org",
         "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "id1vpn.jagoanip.my.id"
-        }
       }
     },
     {
@@ -27,14 +20,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇩 印尼 (Indonesia) 01 - dwt"
+        "🇦🇺 澳大利亚 (Australia) 01 - dwt"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇩 印尼 (Indonesia) 01 - dwt"
+        "🇦🇺 澳大利亚 (Australia) 01 - dwt"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
