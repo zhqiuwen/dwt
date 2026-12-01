@@ -4,28 +4,70 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 01 - dwt",
+      "server": "104.18.42.54",
+      "server_port": 2083,
+      "uuid": "d342d11e-d424-4583-b36e-524ab1f0afa4",
+      "tls": {
+        "enabled": true,
+        "server_name": "newwk1.f1w.de5.net",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "newwk1.f1w.de5.net"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇷🇺 俄罗斯 (Russia) 02 - dwt",
       "server": "194.87.69.12",
       "server_port": 18443,
       "method": "aes-256-gcm",
       "password": "5mKjXAGrliIAlYwWDeFzkCEMIgQdFQLe"
     },
     {
-      "type": "hysteria2",
-      "tag": "🇷🇺 俄罗斯 (Russia) 02 - dwt",
+      "type": "shadowsocks",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 - dwt",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - dwt",
+      "server": "185.22.152.168",
+      "server_port": 18443,
+      "method": "aes-256-gcm",
+      "password": "NTiHBg64fsY8u8DbGrtypD9gPGSL386p"
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 05 - dwt",
       "server": "136.148.83.69",
       "server_port": 443,
-      "password": "87bb2ac4-b7a1-0001-b11d-2107709ea6cb",
+      "uuid": "7dff1be7-b930-0001-a8ad-dc7850168215",
       "tls": {
         "enabled": true,
         "server_name": "szqbx-ru-77dc.my-fade.cloud",
-        "insecure": true
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
       }
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 03 - dwt",
+      "tag": "🇷🇺 俄罗斯 (Russia) 06 - dwt",
       "server": "194.26.229.207",
       "server_port": 4100,
       "uuid": "026ecbd6-2838-40f6-b530-d2c303c4f629",
@@ -39,14 +81,39 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 - dwt",
+      "tag": "🇷🇺 俄罗斯 (Russia) 07 - dwt",
+      "server": "188.130.233.145",
+      "server_port": 8504,
+      "uuid": "cfa3db8f-198c-49d4-94ef-ac778c34879c",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "fasile.karzino-connected.com",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 08 - dwt",
       "server": "201.51.12.98",
       "server_port": 443,
       "uuid": "38308ff1-5aa9-494f-a25a-0f2870d56b3e",
       "tls": {
         "enabled": true,
         "server_name": "vps3.nemnogogo.com",
-        "insecure": true
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
       },
       "transport": {
         "type": "grpc",
@@ -55,7 +122,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 05 - dwt",
+      "tag": "🇷🇺 俄罗斯 (Russia) 09 - dwt",
       "server": "147.45.175.81",
       "server_port": 443,
       "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
@@ -65,7 +132,7 @@
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "safari"
         }
       },
       "transport": {
@@ -74,8 +141,63 @@
       }
     },
     {
+      "type": "hysteria2",
+      "tag": "🇷🇺 俄罗斯 (Russia) 10 - dwt",
+      "server": "103.88.243.142",
+      "server_port": 11592,
+      "password": "41edb44c8e",
+      "tls": {
+        "enabled": true,
+        "server_name": "srv-17e124",
+        "insecure": true
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 06 - dwt",
+      "tag": "🇷🇺 俄罗斯 (Russia) 11 - dwt",
+      "server": "201.34.129.176",
+      "server_port": 443,
+      "uuid": "e5a80650-1c87-42c8-b10b-688475d05b84",
+      "tls": {
+        "enabled": true,
+        "server_name": "v3.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "v3-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 12 - dwt",
+      "server": "159.194.197.39",
+      "server_port": 8443,
+      "uuid": "f292f543-0e0c-4e36-9b38-970c50dac445",
+      "tls": {
+        "enabled": true,
+        "server_name": "v17.bebebera.globalinetforallalwaysandneverbanyoubelieveme.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "v17-bebebera-globalinetforallalwaysandneverbanyoubelieveme-com"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 13 - dwt",
       "server": "201.34.129.176",
       "server_port": 8443,
       "uuid": "e5a80650-1c87-42c8-b10b-688475d05b84",
@@ -83,9 +205,12 @@
         "enabled": true,
         "server_name": "v18.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com",
         "insecure": false,
+        "alpn": [
+          "h2"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "safari"
         }
       },
       "transport": {
@@ -95,7 +220,108 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 07 - dwt",
+      "tag": "🇷🇺 俄罗斯 (Russia) 14 - dwt",
+      "server": "45.80.69.225",
+      "server_port": 443,
+      "uuid": "3710fcb0-c186-48dc-a75f-08b39a50579a",
+      "tls": {
+        "enabled": true,
+        "server_name": "v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 15 - dwt",
+      "server": "45.80.69.225",
+      "server_port": 443,
+      "uuid": "3710fcb0-c186-48dc-a75f-08b39a50579a",
+      "tls": {
+        "enabled": true,
+        "server_name": "v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
+      "transport": {
+        "type": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 16 - dwt",
+      "server": "45.80.69.225",
+      "server_port": 443,
+      "uuid": "3710fcb0-c186-48dc-a75f-08b39a50579a",
+      "tls": {
+        "enabled": true,
+        "server_name": "v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 17 - dwt",
+      "server": "45.80.69.225",
+      "server_port": 443,
+      "uuid": "3710fcb0-c186-48dc-a75f-08b39a50579a",
+      "tls": {
+        "enabled": true,
+        "server_name": "v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 18 - dwt",
+      "server": "45.80.69.225",
+      "server_port": 443,
+      "uuid": "3710fcb0-c186-48dc-a75f-08b39a50579a",
+      "tls": {
+        "enabled": true,
+        "server_name": "v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com",
+        "insecure": false
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 19 - dwt",
       "server": "83.141.70.167",
       "server_port": 443,
       "uuid": "8c0676ea-ac9f-4de5-9c6f-b0de31e38704",
@@ -116,21 +342,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 08 - dwt",
-      "server": "194.26.229.207",
-      "server_port": 2200,
-      "uuid": "026ecbd6-2838-40f6-b530-d2c303c4f629",
-      "transport": {
-        "type": "ws",
-        "path": "/v1",
-        "headers": {
-          "Host": "rzd.ru"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 09 - dwt",
+      "tag": "🇷🇺 俄罗斯 (Russia) 20 - dwt",
       "server": "194.156.117.6",
       "server_port": 443,
       "uuid": "5c22376c-beb2-441d-a5b6-cc91e996af49",
@@ -150,7 +362,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 10 - dwt",
+      "tag": "🇷🇺 俄罗斯 (Russia) 21 - dwt",
       "server": "194.156.117.6",
       "server_port": 443,
       "uuid": "5c22376c-beb2-441d-a5b6-cc91e996af49",
@@ -158,22 +370,64 @@
         "enabled": true,
         "server_name": "v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com",
         "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 22 - dwt",
+      "server": "194.156.117.6",
+      "server_port": 443,
+      "uuid": "5c22376c-beb2-441d-a5b6-cc91e996af49",
+      "tls": {
+        "enabled": true,
+        "server_name": "v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         }
       },
       "transport": {
-        "type": "grpc"
+        "type": "grpc",
+        "service_name": "v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com"
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇷🇺 俄罗斯 (Russia) 11 - dwt",
-      "server": "185.22.152.168",
-      "server_port": 18443,
-      "method": "aes-256-gcm",
-      "password": "NTiHBg64fsY8u8DbGrtypD9gPGSL386p"
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 23 - dwt",
+      "server": "104.171.135.229",
+      "server_port": 443,
+      "uuid": "06ec3898-f952-52a5-8547-51ae1e6f0a62",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "absolute-disaster.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0",
+          "short_id": ""
+        }
+      }
     },
     {
       "type": "selector",
@@ -190,7 +444,19 @@
         "🇷🇺 俄罗斯 (Russia) 08 - dwt",
         "🇷🇺 俄罗斯 (Russia) 09 - dwt",
         "🇷🇺 俄罗斯 (Russia) 10 - dwt",
-        "🇷🇺 俄罗斯 (Russia) 11 - dwt"
+        "🇷🇺 俄罗斯 (Russia) 11 - dwt",
+        "🇷🇺 俄罗斯 (Russia) 12 - dwt",
+        "🇷🇺 俄罗斯 (Russia) 13 - dwt",
+        "🇷🇺 俄罗斯 (Russia) 14 - dwt",
+        "🇷🇺 俄罗斯 (Russia) 15 - dwt",
+        "🇷🇺 俄罗斯 (Russia) 16 - dwt",
+        "🇷🇺 俄罗斯 (Russia) 17 - dwt",
+        "🇷🇺 俄罗斯 (Russia) 18 - dwt",
+        "🇷🇺 俄罗斯 (Russia) 19 - dwt",
+        "🇷🇺 俄罗斯 (Russia) 20 - dwt",
+        "🇷🇺 俄罗斯 (Russia) 21 - dwt",
+        "🇷🇺 俄罗斯 (Russia) 22 - dwt",
+        "🇷🇺 俄罗斯 (Russia) 23 - dwt"
       ]
     },
     {
@@ -207,7 +473,19 @@
         "🇷🇺 俄罗斯 (Russia) 08 - dwt",
         "🇷🇺 俄罗斯 (Russia) 09 - dwt",
         "🇷🇺 俄罗斯 (Russia) 10 - dwt",
-        "🇷🇺 俄罗斯 (Russia) 11 - dwt"
+        "🇷🇺 俄罗斯 (Russia) 11 - dwt",
+        "🇷🇺 俄罗斯 (Russia) 12 - dwt",
+        "🇷🇺 俄罗斯 (Russia) 13 - dwt",
+        "🇷🇺 俄罗斯 (Russia) 14 - dwt",
+        "🇷🇺 俄罗斯 (Russia) 15 - dwt",
+        "🇷🇺 俄罗斯 (Russia) 16 - dwt",
+        "🇷🇺 俄罗斯 (Russia) 17 - dwt",
+        "🇷🇺 俄罗斯 (Russia) 18 - dwt",
+        "🇷🇺 俄罗斯 (Russia) 19 - dwt",
+        "🇷🇺 俄罗斯 (Russia) 20 - dwt",
+        "🇷🇺 俄罗斯 (Russia) 21 - dwt",
+        "🇷🇺 俄罗斯 (Russia) 22 - dwt",
+        "🇷🇺 俄罗斯 (Russia) 23 - dwt"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -4,32 +4,32 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🌐 其他地区 (Other) 01 - dwt
-  server: 104.18.32.47
-  port: 443
+- name: 🇺🇸 美国 (United States) 01 (家宽) - dwt
+  server: 188.114.97.3
+  port: 2083
   udp: true
   type: vless
-  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
+  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
   tls: true
-  servername: sinavm2.soft10.ir
+  servername: newwk1.f1w.de5.net
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
+    path: /
     headers:
-      Host: sinavm2.soft10.ir
+      Host: newwk1.f1w.de5.net
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🌐 其他地区 (Other) 01 - dwt
+  - 🇺🇸 美国 (United States) 01 (家宽) - dwt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🌐 其他地区 (Other) 01 - dwt
+  - 🇺🇸 美国 (United States) 01 (家宽) - dwt
 rules:
 - MATCH,PROXIES
