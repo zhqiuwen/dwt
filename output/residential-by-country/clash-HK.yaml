@@ -5,12 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - dwt
-  server: quick.634570.xyz
-  port: 34567
+  server: 116.48.34.227
+  port: 443
   udp: true
   type: hysteria2
-  password: alvin9999.com
-  sni: quick.634570.xyz
+  password: 88f6e3c4-1d01-11ef-812c-f23c91cfbbc9
+  sni: 065903d9-tpneo0-trdynx-1rk9y.hk3.hyhuawei.com
   skip-cert-verify: false
 - name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - dwt
   server: 5641sdds.df6h451rh.xin

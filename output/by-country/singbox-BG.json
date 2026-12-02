@@ -4,40 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 01 - dwt",
-      "server": "213.183.63.60",
-      "server_port": 9061,
-      "method": "aes-256-cfb",
-      "password": "4R3hUfZ2FHhDmNcP"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 02 - dwt",
-      "server": "213.183.63.60",
-      "server_port": 9098,
-      "method": "aes-256-cfb",
-      "password": "aLpQtfEZe445QyHk"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 03 - dwt",
-      "server": "213.183.63.60",
-      "server_port": 9066,
-      "method": "aes-256-cfb",
-      "password": "2KUaE2a8NWTvuCZ3"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 04 - dwt",
-      "server": "213.183.63.60",
-      "server_port": 9049,
-      "method": "aes-256-cfb",
-      "password": "PRBf4BS2HvJqtWxY"
-    },
-    {
       "type": "vless",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 05 - dwt",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 01 - dwt",
       "server": "195.123.226.21",
       "server_port": 443,
       "uuid": "6589c320-db68-43cd-a273-b46299bab355",
@@ -58,7 +26,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 06 - dwt",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 02 - dwt",
       "server": "170.168.43.28",
       "server_port": 443,
       "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
@@ -78,33 +46,12 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 07 - dwt",
-      "server": "213.183.53.49",
-      "server_port": 8465,
-      "uuid": "9708a7c5-cf08-454c-bde8-c2100d854b56",
-      "tls": {
-        "enabled": true,
-        "server_name": "packs.plumstatic.com",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws"
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇧🇬 保加利亚 (Bulgaria) 01 - dwt",
-        "🇧🇬 保加利亚 (Bulgaria) 02 - dwt",
-        "🇧🇬 保加利亚 (Bulgaria) 03 - dwt",
-        "🇧🇬 保加利亚 (Bulgaria) 04 - dwt",
-        "🇧🇬 保加利亚 (Bulgaria) 05 - dwt",
-        "🇧🇬 保加利亚 (Bulgaria) 06 - dwt",
-        "🇧🇬 保加利亚 (Bulgaria) 07 - dwt"
+        "🇧🇬 保加利亚 (Bulgaria) 02 - dwt"
       ]
     },
     {
@@ -112,12 +59,7 @@
       "tag": "auto",
       "outbounds": [
         "🇧🇬 保加利亚 (Bulgaria) 01 - dwt",
-        "🇧🇬 保加利亚 (Bulgaria) 02 - dwt",
-        "🇧🇬 保加利亚 (Bulgaria) 03 - dwt",
-        "🇧🇬 保加利亚 (Bulgaria) 04 - dwt",
-        "🇧🇬 保加利亚 (Bulgaria) 05 - dwt",
-        "🇧🇬 保加利亚 (Bulgaria) 06 - dwt",
-        "🇧🇬 保加利亚 (Bulgaria) 07 - dwt"
+        "🇧🇬 保加利亚 (Bulgaria) 02 - dwt"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

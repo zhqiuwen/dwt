@@ -10,7 +10,7 @@ proxies:
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: k_WGcQ81J4umD9HJ2gyihbUEwOnfN_5q
+  password: iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f
 - name: 🇷🇴 罗马尼亚 (Romania) 02 - dwt
   server: 46.28.67.55
   port: 443
@@ -24,6 +24,17 @@ proxies:
     short-id: d06d78e974491b6e
   servername: www.cloudflare.com
   client-fingerprint: chrome
+- name: 🇷🇴 罗马尼亚 (Romania) 03 - dwt
+  server: 195.137.226.81
+  port: 2087
+  udp: true
+  type: trojan
+  password: QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ
+  sni: gtavi.xelviro.ir
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /wss
 proxy-groups:
 - name: PROXIES
   type: select
@@ -31,6 +42,7 @@ proxy-groups:
   - AUTO
   - 🇷🇴 罗马尼亚 (Romania) 01 - dwt
   - 🇷🇴 罗马尼亚 (Romania) 02 - dwt
+  - 🇷🇴 罗马尼亚 (Romania) 03 - dwt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -38,5 +50,6 @@ proxy-groups:
   proxies:
   - 🇷🇴 罗马尼亚 (Romania) 01 - dwt
   - 🇷🇴 罗马尼亚 (Romania) 02 - dwt
+  - 🇷🇴 罗马尼亚 (Romania) 03 - dwt
 rules:
 - MATCH,PROXIES

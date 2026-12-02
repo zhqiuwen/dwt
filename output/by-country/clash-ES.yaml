@@ -13,49 +13,46 @@ proxies:
   password: BwcAUZk8hUFAkDGN
 - name: 🇪🇸 西班牙 (Spain) 02 - dwt
   server: 5.188.181.201
-  port: 9041
+  port: 9001
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: U6qnYRhfyDmn8sgn
+  password: UkXRsXvR6buDMG2Y
 - name: 🇪🇸 西班牙 (Spain) 03 - dwt
   server: 5.188.181.201
-  port: 9003
+  port: 9020
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: JdmRK9gMEqFgs8nP
+  password: BNmAXXxAHYpTRdzu
 - name: 🇪🇸 西班牙 (Spain) 04 - dwt
   server: 5.188.181.201
-  port: 9014
+  port: 9005
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: KnJGad3FqTvjqbaX
+  password: ZET59LF6DvCC8KVt
 - name: 🇪🇸 西班牙 (Spain) 05 - dwt
-  server: 213.182.201.136
-  port: 3090
+  server: 5.188.181.201
+  port: 9042
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: S7KwUu7yBy58S3Ga
+- name: 🇪🇸 西班牙 (Spain) 06 - dwt
+  server: 83.147.18.3
+  port: 443
   udp: true
   type: vless
-  uuid: 97a70fd1-6a78-4671-a0e2-736f7f82e6bf
-  network: grpc
-  grpc-opts:
-    grpc-service-name: vless
-- name: 🇪🇸 西班牙 (Spain) 06 - dwt
-  server: 5.188.181.201
-  port: 9027
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: EXN3S3eQpjE7EJu8
+  uuid: 9f61cdf4-810d-4052-bbc7-2da0c8e20104
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 3iVJAIGPx6JMlhlRmfpGrHkSmLpHJ4CPvBBH7KsFrFA
+    short-id: fd8cf7e1173f0edb
+  servername: www.cloudflare.com
+  client-fingerprint: ''
 - name: 🇪🇸 西班牙 (Spain) 07 - dwt
-  server: 5.188.181.201
-  port: 9025
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: XPtzA9sCug3SPR4c
-- name: 🇪🇸 西班牙 (Spain) 08 - dwt
   server: 212.227.235.66
   port: 2053
   udp: true
@@ -66,29 +63,15 @@ proxies:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
     short-id: 385366c80310403d
   servername: www.apple.com
-  client-fingerprint: random
-- name: 🇪🇸 西班牙 (Spain) 09 - dwt
+  client-fingerprint: edge
+- name: 🇪🇸 西班牙 (Spain) 08 - dwt
   server: 108.181.121.170
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: qItG8SueYQcP
-- name: 🇪🇸 西班牙 (Spain) 10 - dwt
-  server: 5.188.181.201
-  port: 9040
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: p9z5BVADH2YFs3MN
-- name: 🇪🇸 西班牙 (Spain) 11 - dwt
-  server: 108.181.121.178
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: WSyL4XTwNsdv
-- name: 🇪🇸 西班牙 (Spain) 12 - dwt
+- name: 🇪🇸 西班牙 (Spain) 09 - dwt
   server: 194.87.45.35
   port: 443
   udp: true
@@ -103,7 +86,14 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 7232d6f110bc
-- name: 🇪🇸 西班牙 (Spain) 13 - dwt
+- name: 🇪🇸 西班牙 (Spain) 10 - dwt
+  server: 108.181.121.178
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: WSyL4XTwNsdv
+- name: 🇪🇸 西班牙 (Spain) 11 - dwt
   server: 196.196.149.80
   port: 443
   udp: true
@@ -118,6 +108,19 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: ''
+- name: 🇪🇸 西班牙 (Spain) 12 - dwt
+  server: 46.28.71.247
+  port: 443
+  udp: true
+  type: vless
+  uuid: 12c53e32-e589-47d6-b857-e4132294f767
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE
+    short-id: 0dfc23fe80778c00
+  servername: www.cloudflare.com
+  client-fingerprint: qq
 proxy-groups:
 - name: PROXIES
   type: select
@@ -135,7 +138,6 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 10 - dwt
   - 🇪🇸 西班牙 (Spain) 11 - dwt
   - 🇪🇸 西班牙 (Spain) 12 - dwt
-  - 🇪🇸 西班牙 (Spain) 13 - dwt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -153,6 +155,5 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 10 - dwt
   - 🇪🇸 西班牙 (Spain) 11 - dwt
   - 🇪🇸 西班牙 (Spain) 12 - dwt
-  - 🇪🇸 西班牙 (Spain) 13 - dwt
 rules:
 - MATCH,PROXIES

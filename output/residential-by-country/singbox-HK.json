@@ -6,12 +6,12 @@
     {
       "type": "hysteria2",
       "tag": "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - dwt",
-      "server": "quick.634570.xyz",
-      "server_port": 34567,
-      "password": "alvin9999.com",
+      "server": "116.48.34.227",
+      "server_port": 443,
+      "password": "88f6e3c4-1d01-11ef-812c-f23c91cfbbc9",
       "tls": {
         "enabled": true,
-        "server_name": "quick.634570.xyz",
+        "server_name": "065903d9-tpneo0-trdynx-1rk9y.hk3.hyhuawei.com",
         "insecure": false
       }
     },

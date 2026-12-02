@@ -9,7 +9,7 @@
       "server": "82.152.132.211",
       "server_port": 8044,
       "method": "chacha20-ietf-poly1305",
-      "password": "k_WGcQ81J4umD9HJ2gyihbUEwOnfN_5q"
+      "password": "iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f"
     },
     {
       "type": "vless",
@@ -33,12 +33,39 @@
       }
     },
     {
+      "type": "trojan",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 03 - dwt",
+      "server": "195.137.226.81",
+      "server_port": 2087,
+      "password": "QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ",
+      "tls": {
+        "enabled": true,
+        "server_name": "gtavi.xelviro.ir",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/wss",
+        "headers": {
+          "Host": "gtavi.xelviro.ir"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇷🇴 罗马尼亚 (Romania) 01 - dwt",
-        "🇷🇴 罗马尼亚 (Romania) 02 - dwt"
+        "🇷🇴 罗马尼亚 (Romania) 02 - dwt",
+        "🇷🇴 罗马尼亚 (Romania) 03 - dwt"
       ]
     },
     {
@@ -46,7 +73,8 @@
       "tag": "auto",
       "outbounds": [
         "🇷🇴 罗马尼亚 (Romania) 01 - dwt",
-        "🇷🇴 罗马尼亚 (Romania) 02 - dwt"
+        "🇷🇴 罗马尼亚 (Romania) 02 - dwt",
+        "🇷🇴 罗马尼亚 (Romania) 03 - dwt"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
