@@ -4,14 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇩🇪 德国 (Germany) 01 (移动家宽) - dwt
-  server: 47.254.170.95
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇺🇸 美国 (United States) 02 (家宽) - dwt
+- name: 🇺🇸 美国 (United States) 01 (家宽) - dwt
   server: 12.217.32.106
   port: 443
   udp: true
@@ -19,46 +12,15 @@ proxies:
   password: 5DBEA857D0AAD6AF2D056DC38500E67E
   sni: a7x2a06a22.boredgamings.xyz
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 03 (家宽) - dwt
-  server: 195.133.135.238
-  port: 10086
-  udp: true
-  type: vmess
-  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
-  alterId: 0
-  cipher: auto
-- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - dwt
-  server: 116.48.34.227
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 88f6e3c4-1d01-11ef-812c-f23c91cfbbc9
-  sni: 065903d9-tpneo0-trdynx-1rk9y.hk3.hyhuawei.com
-  skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - dwt
-  server: 5641sdds.df6h451rh.xin
+- name: 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - dwt
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
   port: 443
   udp: true
   type: anytls
   password: 0324fbc29561
-  sni: images.ctfassets.net
+  sni: px.ads.linkedin.com
   skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 06 (家宽) - dwt
-  server: 188.114.97.1
-  port: 443
-  udp: true
-  type: vless
-  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
-  tls: true
-  servername: orc.a56.me
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /cdnws
-    headers:
-      Host: orc.a56.me
-- name: 🇹🇼 中国台湾 (Taiwan) 07 (家宽) - dwt
+- name: 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - dwt
   server: a54ge.df6h451rh.xin
   port: 443
   udp: true
@@ -66,29 +28,41 @@ proxies:
   password: 0324fbc29561
   sni: docs.microsoft.com
   skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - dwt
+  server: ibsdsf.df6h451rh.xin
+  port: 443
+  udp: true
+  type: anytls
+  password: 2902c46c8493
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - dwt
+  server: rtifgjdr.df6h451rh.xin
+  port: 443
+  udp: true
+  type: anytls
+  password: 2902c46c8493
+  sni: docs.microsoft.com
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇩🇪 德国 (Germany) 01 (移动家宽) - dwt
-  - 🇺🇸 美国 (United States) 02 (家宽) - dwt
-  - 🇸🇬 新加坡 (Singapore) 03 (家宽) - dwt
+  - 🇺🇸 美国 (United States) 01 (家宽) - dwt
+  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - dwt
+  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - dwt
   - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - dwt
-  - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - dwt
-  - 🇯🇵 日本 (Japan) 06 (家宽) - dwt
-  - 🇹🇼 中国台湾 (Taiwan) 07 (家宽) - dwt
+  - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - dwt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇪 德国 (Germany) 01 (移动家宽) - dwt
-  - 🇺🇸 美国 (United States) 02 (家宽) - dwt
-  - 🇸🇬 新加坡 (Singapore) 03 (家宽) - dwt
+  - 🇺🇸 美国 (United States) 01 (家宽) - dwt
+  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - dwt
+  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - dwt
   - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - dwt
-  - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - dwt
-  - 🇯🇵 日本 (Japan) 06 (家宽) - dwt
-  - 🇹🇼 中国台湾 (Taiwan) 07 (家宽) - dwt
+  - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - dwt
 rules:
 - MATCH,PROXIES

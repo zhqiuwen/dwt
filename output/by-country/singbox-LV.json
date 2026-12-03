@@ -7,32 +7,29 @@
       "type": "shadowsocks",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 01 - dwt",
       "server": "185.135.86.175",
-      "server_port": 9007,
+      "server_port": 9094,
       "method": "aes-256-cfb",
-      "password": "kSPmvwdFzGMMW5pY"
+      "password": "rpgbNnU9rDDU4aWZ"
     },
     {
-      "type": "hysteria2",
+      "type": "shadowsocks",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 02 - dwt",
-      "server": "31.58.171.115",
-      "server_port": 443,
-      "password": "yRty8lNKfoHi9ASEcv9wWN52vchlUmi4DwhV3nLLk5E",
-      "tls": {
-        "enabled": true,
-        "server_name": "31.58.171.115",
-        "insecure": true,
-        "alpn": [
-          "h3"
-        ]
-      },
-      "obfs": {
-        "type": "salamander",
-        "password": "u7O1AmeRcR_oogJzlY3HnVddMwdx-0oo"
-      }
+      "server": "185.135.86.175",
+      "server_port": 9082,
+      "method": "aes-256-cfb",
+      "password": "45xgMgm386pjWjTx"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 03 - dwt",
+      "server": "185.135.86.175",
+      "server_port": 9033,
+      "method": "aes-256-cfb",
+      "password": "UTJA57ypk2XKQpnm"
     },
     {
       "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 03 - dwt",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 04 - dwt",
       "server": "195.123.213.28",
       "server_port": 443,
       "uuid": "02fcc1a4-ee90-4970-8bbb-4ffaa8109d24",
@@ -58,7 +55,8 @@
         "auto",
         "🇱🇻 拉脱维亚 (Latvia) 01 - dwt",
         "🇱🇻 拉脱维亚 (Latvia) 02 - dwt",
-        "🇱🇻 拉脱维亚 (Latvia) 03 - dwt"
+        "🇱🇻 拉脱维亚 (Latvia) 03 - dwt",
+        "🇱🇻 拉脱维亚 (Latvia) 04 - dwt"
       ]
     },
     {
@@ -67,7 +65,8 @@
       "outbounds": [
         "🇱🇻 拉脱维亚 (Latvia) 01 - dwt",
         "🇱🇻 拉脱维亚 (Latvia) 02 - dwt",
-        "🇱🇻 拉脱维亚 (Latvia) 03 - dwt"
+        "🇱🇻 拉脱维亚 (Latvia) 03 - dwt",
+        "🇱🇻 拉脱维亚 (Latvia) 04 - dwt"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

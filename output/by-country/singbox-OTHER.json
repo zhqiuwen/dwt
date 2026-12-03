@@ -4,16 +4,17 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇹🇭 泰国 (Thailand) 01 - dwt",
-      "server": "108.138.26.63",
+      "type": "vmess",
+      "tag": "🌐 其他地区 (Other) 01 - dwt",
+      "server": "188.114.99.137",
       "server_port": 80,
-      "uuid": "05f53797-bd04-4006-8a78-41c071e67837",
+      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+      "security": "auto",
       "transport": {
         "type": "ws",
-        "path": "/tikvpn2/",
+        "path": "/ws",
         "headers": {
-          "Host": "d27g7kjkk3cw22.cloudfront.net"
+          "Host": "vmess.lbw666.dpdns.org"
         }
       }
     },
@@ -22,14 +23,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇭 泰国 (Thailand) 01 - dwt"
+        "🌐 其他地区 (Other) 01 - dwt"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇭 泰国 (Thailand) 01 - dwt"
+        "🌐 其他地区 (Other) 01 - dwt"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
