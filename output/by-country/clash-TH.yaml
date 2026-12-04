@@ -4,30 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇿 捷克 (Czech) 01 - dwt
-  server: 153.76.190.31
-  port: 2083
+- name: 🇹🇭 泰国 (Thailand) 01 - dwt
+  server: aisplay.ais.co.th
+  port: 80
   udp: true
   type: vless
-  uuid: d65fb384-5029-4edf-bdc7-0f5960600e3d
-  tls: true
-  servername: speedtestmark.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
+  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
   network: ws
   ws-opts:
-    path: /vless-ws
+    path: /zaya
+    headers:
+      Host: d18hybc8il36ui.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇿 捷克 (Czech) 01 - dwt
+  - 🇹🇭 泰国 (Thailand) 01 - dwt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇿 捷克 (Czech) 01 - dwt
+  - 🇹🇭 泰国 (Thailand) 01 - dwt
 rules:
 - MATCH,PROXIES
