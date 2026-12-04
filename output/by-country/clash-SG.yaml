@@ -5,20 +5,34 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇬 新加坡 (Singapore) 01 - dwt
-  server: 149.88.106.73
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡 (Singapore) 02 - dwt
   server: 149.88.107.74
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬 新加坡 (Singapore) 02 - dwt
+  server: 128.199.172.224
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
 - name: 🇸🇬 新加坡 (Singapore) 03 - dwt
+  server: 149.88.107.47
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬 新加坡 (Singapore) 04 - dwt
+  server: 149.88.106.74
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬 新加坡 (Singapore) 05 - dwt
   server: 149.88.23.202
   port: 18000
   udp: true
@@ -26,20 +40,6 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
-- name: 🇸🇬 新加坡 (Singapore) 04 - dwt
-  server: 128.199.172.224
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 05 - dwt
-  server: 149.88.107.47
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇬 新加坡 (Singapore) 06 - dwt
   server: 68.183.227.4
   port: 8080
@@ -55,14 +55,14 @@ proxies:
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
 - name: 🇸🇬 新加坡 (Singapore) 08 - dwt
-  server: 68.183.227.236
+  server: 128.1.186.132
   port: 8080
   udp: true
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
 - name: 🇸🇬 新加坡 (Singapore) 09 - dwt
-  server: 149.88.106.74
+  server: 149.88.106.73
   port: 19999
   udp: true
   type: ss
@@ -77,45 +77,20 @@ proxies:
   alterId: 0
   cipher: auto
 - name: 🇸🇬 新加坡 (Singapore) 11 - dwt
-  server: 54f99e88-tpsyo0-unh4sc-xm0q.sg7.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 3437f34e-1b77-11eb-8684-f23c913c8d2b
-  sni: 54f99e88-tpsyo0-unh4sc-xm0q.sg7.hyhuawei.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 12 - dwt
-  server: 47.84.226.221
-  port: 443
-  udp: true
-  type: vless
-  uuid: 49b91402-f8e3-4390-9d7b-b7eddc2684a4
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: gVQsvRtzd77zlvKW4Gk0dAOJNPRa7cfN1-jVe_AJ8Bo
-    short-id: e1c483f9d4437d42
-  servername: www.samsung.com
-  client-fingerprint: firefox
-- name: 🇸🇬 新加坡 (Singapore) 13 - dwt
-  server: 149.88.107.51
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 14 - dwt
   server: 128.1.186.73
   port: 8080
   udp: true
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 15 - dwt
+- name: 🇸🇬 新加坡 (Singapore) 12 - dwt
+  server: 68.183.235.240
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 13 - dwt
   server: 173.234.15.84
   port: 48994
   udp: true
@@ -123,60 +98,7 @@ proxies:
   password: Z5lvhmLqSc
   sni: 173.234.15.84
   skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 16 - dwt
-  server: 68.183.235.122
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 17 - dwt
-  server: 68.183.235.240
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 18 - dwt
-  server: 188.114.99.137
-  port: 80
-  udp: true
-  type: vless
-  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: sg2.encryzon.com
-- name: 🇸🇬 新加坡 (Singapore) 19 - dwt
-  server: 128.1.186.132
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 20 - dwt
-  server: 138.2.73.238
-  port: 50160
-  udp: true
-  type: hysteria2
-  password: f87376e17da040ed04c9665ce8972930
-  sni: 138.2.73.238
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 21 - dwt
-  server: 203.27.107.67
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇸🇬 新加坡 (Singapore) 22 - dwt
+- name: 🇸🇬 新加坡 (Singapore) 14 - dwt
   server: 149.88.106.72
   port: 52014
   udp: true
@@ -188,8 +110,73 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
+  client-fingerprint: firefox
+- name: 🇸🇬 新加坡 (Singapore) 15 - dwt
+  server: 45.32.126.249
+  port: 443
+  udp: true
+  type: vless
+  uuid: 96288035-2526-4bc6-83f2-efbe3814d6c3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 4ZGbaBrIMTMJtJCzU-vyyLPT1nMVXSEadUYdxL6jQUk
+    short-id: aac3e885ab704d81
+  servername: www.microsoft.com
   client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 23 - dwt
+- name: 🇸🇬 新加坡 (Singapore) 16 - dwt
+  server: 47.84.226.221
+  port: 443
+  udp: true
+  type: vless
+  uuid: 49b91402-f8e3-4390-9d7b-b7eddc2684a4
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: gVQsvRtzd77zlvKW4Gk0dAOJNPRa7cfN1-jVe_AJ8Bo
+    short-id: e1c483f9d4437d42
+  servername: www.samsung.com
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 17 - dwt
+  server: 68.183.235.122
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 18 - dwt
+  server: 172.236.139.236
+  port: 443
+  udp: true
+  type: hysteria2
+  password: bd515574-3b10-11ee-ac14-f23c9164ca5d
+  sni: c6f158b6-tpneo0-tu0ezx-1m7l4.sg7.hyhuawei.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 19 - dwt
+  server: 206.206.78.36
+  port: 443
+  udp: true
+  type: vless
+  uuid: e3f0c894-0f76-4683-a751-6a93da8fd14d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: UOLfRKeEoVxkp-APTF2OlvFkKSoiR2mWzUuhSWxcVmQ
+    short-id: 133a3f10a1581047
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 20 - dwt
+  server: support.zoom.us
+  port: 80
+  udp: true
+  type: vless
+  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: sg2.encryzon.com
+- name: 🇸🇬 新加坡 (Singapore) 21 - dwt
   server: 140.245.113.33
   port: 443
   udp: true
@@ -202,22 +189,7 @@ proxies:
     short-id: c940a3b6d60b8611
   servername: learn.microsoft.com
   client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 24 - dwt
-  server: 170.114.52.2
-  port: 443
-  udp: true
-  type: vless
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇸🇬 新加坡 (Singapore) 25 - dwt
+- name: 🇸🇬 新加坡 (Singapore) 22 - dwt
   server: 140.245.51.48
   port: 23508
   udp: true
@@ -228,28 +200,36 @@ proxies:
   reality-opts:
     public-key: b-X0WKbGUh4FDrCf5zMuKOyzPcrpZtkuA1F9JsQxyz4
   servername: www.iij.ad.jp
-  client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 26 - dwt
-  server: 206.206.78.36
+  client-fingerprint: firefox
+- name: 🇸🇬 新加坡 (Singapore) 23 - dwt
+  server: cloudzy.tvbs747.eu.cc
   port: 443
   udp: true
   type: vless
-  uuid: e3f0c894-0f76-4683-a751-6a93da8fd14d
-  flow: xtls-rprx-vision
+  uuid: 3efb8794-e226-4e87-a3df-0eddf5f5b17d
   tls: true
-  reality-opts:
-    public-key: UOLfRKeEoVxkp-APTF2OlvFkKSoiR2mWzUuhSWxcVmQ
-    short-id: 133a3f10a1581047
-  servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇸🇬 新加坡 (Singapore) 27 - dwt
-  server: 195.133.135.238
-  port: 10086
+  servername: cloudzy.tvbs747.eu.cc
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: cloudzy.tvbs747.eu.cc
+- name: 🇸🇬 新加坡 (Singapore) 24 - dwt
+  server: 170.114.52.2
+  port: 443
   udp: true
-  type: vmess
-  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
 proxy-groups:
 - name: PROXIES
   type: select
@@ -279,9 +259,6 @@ proxy-groups:
   - 🇸🇬 新加坡 (Singapore) 22 - dwt
   - 🇸🇬 新加坡 (Singapore) 23 - dwt
   - 🇸🇬 新加坡 (Singapore) 24 - dwt
-  - 🇸🇬 新加坡 (Singapore) 25 - dwt
-  - 🇸🇬 新加坡 (Singapore) 26 - dwt
-  - 🇸🇬 新加坡 (Singapore) 27 - dwt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -311,8 +288,5 @@ proxy-groups:
   - 🇸🇬 新加坡 (Singapore) 22 - dwt
   - 🇸🇬 新加坡 (Singapore) 23 - dwt
   - 🇸🇬 新加坡 (Singapore) 24 - dwt
-  - 🇸🇬 新加坡 (Singapore) 25 - dwt
-  - 🇸🇬 新加坡 (Singapore) 26 - dwt
-  - 🇸🇬 新加坡 (Singapore) 27 - dwt
 rules:
 - MATCH,PROXIES
