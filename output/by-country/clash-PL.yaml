@@ -6,30 +6,19 @@ log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - dwt
   server: 217.30.10.44
-  port: 9071
+  port: 9063
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: mENfxTFQpRKKh4As
+  password: aQqJbtwFGcCCaeL3
 - name: 🇵🇱 波兰 (Poland) 02 - dwt
   server: 217.30.10.44
-  port: 9052
+  port: 9076
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: jt2ekBNc9HuVtm2a
+  password: S2zDyyPcmZN2h8EC
 - name: 🇵🇱 波兰 (Poland) 03 - dwt
-  server: 45.194.66.177
-  port: 443
-  udp: true
-  type: vless
-  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 31tawwo0.virtual-network.lol
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 04 - dwt
   server: 191.217.253.12
   port: 443
   udp: true
@@ -42,7 +31,46 @@ proxies:
     short-id: db04ce8bdb8900f1
   servername: 191.217.253.12
   client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 04 - dwt
+  server: 45.194.66.177
+  port: 443
+  udp: true
+  type: vless
+  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 31tawwo0.virtual-network.lol
+  skip-cert-verify: false
+  client-fingerprint: firefox
 - name: 🇵🇱 波兰 (Poland) 05 - dwt
+  server: 144.31.171.12
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  tls: true
+  servername: pl2.omgcloud.ru
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇵🇱 波兰 (Poland) 06 - dwt
+  server: 89.40.1.66
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
+  tls: true
+  reality-opts:
+    public-key: k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo
+    short-id: 5a315c38f545398e
+  servername: 4f008dg.pl9.nodegate.club
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: c93d46252fef
+- name: 🇵🇱 波兰 (Poland) 07 - dwt
   server: d6ae3ft.pl4.nodegate.club
   port: 443
   udp: true
@@ -54,7 +82,7 @@ proxies:
     public-key: Q5IWzeQE1M2PctmDG25MT_De3eMjeSryfUQR4mtsgw0
     short-id: 187fa174c9540a27
   servername: d6ae3ft.pl4.nodegate.club
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -65,6 +93,8 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 03 - dwt
   - 🇵🇱 波兰 (Poland) 04 - dwt
   - 🇵🇱 波兰 (Poland) 05 - dwt
+  - 🇵🇱 波兰 (Poland) 06 - dwt
+  - 🇵🇱 波兰 (Poland) 07 - dwt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -75,5 +105,7 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 03 - dwt
   - 🇵🇱 波兰 (Poland) 04 - dwt
   - 🇵🇱 波兰 (Poland) 05 - dwt
+  - 🇵🇱 波兰 (Poland) 06 - dwt
+  - 🇵🇱 波兰 (Poland) 07 - dwt
 rules:
 - MATCH,PROXIES

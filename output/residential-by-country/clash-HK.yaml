@@ -5,14 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - dwt
-  server: 203.198.86.142
-  port: 443
-  udp: true
-  type: hysteria2
-  password: bdf3e15e-c64c-11ea-82ef-f23c9164ca5d
-  sni: 72755f9b-tpneo0-tsdg75-tlhh.nw4.hyhuawei.com
-  skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - dwt
   server: ibsdsf.df6h451rh.xin
   port: 443
   udp: true
@@ -26,13 +18,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - dwt
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - dwt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - dwt
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - dwt
 rules:
 - MATCH,PROXIES

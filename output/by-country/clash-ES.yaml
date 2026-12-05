@@ -5,19 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 - dwt
-  server: 5.188.181.201
-  port: 9005
+  server: 108.181.121.170
+  port: 443
   udp: true
   type: ss
-  cipher: aes-256-cfb
-  password: ZET59LF6DvCC8KVt
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
 - name: 🇪🇸 西班牙 (Spain) 02 - dwt
-  server: 5.188.181.201
-  port: 9037
+  server: 108.181.121.178
+  port: 443
   udp: true
   type: ss
-  cipher: aes-256-cfb
-  password: TN2YqghxeFDKZfLU
+  cipher: chacha20-ietf-poly1305
+  password: WSyL4XTwNsdv
 - name: 🇪🇸 西班牙 (Spain) 03 - dwt
   server: 5.188.181.201
   port: 9054
@@ -27,26 +27,19 @@ proxies:
   password: VcFuyXvND2yQWSFY
 - name: 🇪🇸 西班牙 (Spain) 04 - dwt
   server: 5.188.181.201
-  port: 9042
+  port: 9005
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: S7KwUu7yBy58S3Ga
+  password: ZET59LF6DvCC8KVt
 - name: 🇪🇸 西班牙 (Spain) 05 - dwt
-  server: 108.181.121.178
-  port: 443
+  server: 5.188.181.201
+  port: 9037
   udp: true
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: WSyL4XTwNsdv
+  cipher: aes-256-cfb
+  password: TN2YqghxeFDKZfLU
 - name: 🇪🇸 西班牙 (Spain) 06 - dwt
-  server: 108.181.121.170
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
-- name: 🇪🇸 西班牙 (Spain) 07 - dwt
   server: 212.227.235.66
   port: 2053
   udp: true
@@ -57,7 +50,7 @@ proxies:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
     short-id: 385366c80310403d
   servername: www.apple.com
-  client-fingerprint: firefox
+  client-fingerprint: edge
 proxy-groups:
 - name: PROXIES
   type: select
@@ -69,7 +62,6 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 04 - dwt
   - 🇪🇸 西班牙 (Spain) 05 - dwt
   - 🇪🇸 西班牙 (Spain) 06 - dwt
-  - 🇪🇸 西班牙 (Spain) 07 - dwt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -81,6 +73,5 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 04 - dwt
   - 🇪🇸 西班牙 (Spain) 05 - dwt
   - 🇪🇸 西班牙 (Spain) 06 - dwt
-  - 🇪🇸 西班牙 (Spain) 07 - dwt
 rules:
 - MATCH,PROXIES

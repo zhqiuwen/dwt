@@ -6,18 +6,18 @@
     {
       "type": "shadowsocks",
       "tag": "🇪🇸 西班牙 (Spain) 01 - dwt",
-      "server": "5.188.181.201",
-      "server_port": 9005,
-      "method": "aes-256-cfb",
-      "password": "ZET59LF6DvCC8KVt"
+      "server": "108.181.121.170",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "qItG8SueYQcP"
     },
     {
       "type": "shadowsocks",
       "tag": "🇪🇸 西班牙 (Spain) 02 - dwt",
-      "server": "5.188.181.201",
-      "server_port": 9037,
-      "method": "aes-256-cfb",
-      "password": "TN2YqghxeFDKZfLU"
+      "server": "108.181.121.178",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "WSyL4XTwNsdv"
     },
     {
       "type": "shadowsocks",
@@ -31,29 +31,21 @@
       "type": "shadowsocks",
       "tag": "🇪🇸 西班牙 (Spain) 04 - dwt",
       "server": "5.188.181.201",
-      "server_port": 9042,
+      "server_port": 9005,
       "method": "aes-256-cfb",
-      "password": "S7KwUu7yBy58S3Ga"
+      "password": "ZET59LF6DvCC8KVt"
     },
     {
       "type": "shadowsocks",
       "tag": "🇪🇸 西班牙 (Spain) 05 - dwt",
-      "server": "108.181.121.178",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "WSyL4XTwNsdv"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 06 - dwt",
-      "server": "108.181.121.170",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "qItG8SueYQcP"
+      "server": "5.188.181.201",
+      "server_port": 9037,
+      "method": "aes-256-cfb",
+      "password": "TN2YqghxeFDKZfLU"
     },
     {
       "type": "vless",
-      "tag": "🇪🇸 西班牙 (Spain) 07 - dwt",
+      "tag": "🇪🇸 西班牙 (Spain) 06 - dwt",
       "server": "212.227.235.66",
       "server_port": 2053,
       "uuid": "06b21aa9-65fe-4896-b0b6-a72182e1ed8a",
@@ -62,7 +54,7 @@
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "edge"
         },
         "reality": {
           "enabled": true,
@@ -81,8 +73,7 @@
         "🇪🇸 西班牙 (Spain) 03 - dwt",
         "🇪🇸 西班牙 (Spain) 04 - dwt",
         "🇪🇸 西班牙 (Spain) 05 - dwt",
-        "🇪🇸 西班牙 (Spain) 06 - dwt",
-        "🇪🇸 西班牙 (Spain) 07 - dwt"
+        "🇪🇸 西班牙 (Spain) 06 - dwt"
       ]
     },
     {
@@ -94,8 +85,7 @@
         "🇪🇸 西班牙 (Spain) 03 - dwt",
         "🇪🇸 西班牙 (Spain) 04 - dwt",
         "🇪🇸 西班牙 (Spain) 05 - dwt",
-        "🇪🇸 西班牙 (Spain) 06 - dwt",
-        "🇪🇸 西班牙 (Spain) 07 - dwt"
+        "🇪🇸 西班牙 (Spain) 06 - dwt"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
