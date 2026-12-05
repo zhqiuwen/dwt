@@ -28,6 +28,8 @@ proxies:
   network: ws
   ws-opts:
     path: /vless-ws
+    headers:
+      Host: speedtestmark.com
 proxy-groups:
 - name: PROXIES
   type: select

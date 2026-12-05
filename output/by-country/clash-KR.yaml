@@ -21,65 +21,22 @@ proxies:
   alterId: 0
   cipher: auto
 - name: 🇰🇷 韩国 (South Korea) 03 - dwt
-  server: 49.254.204.133
-  port: 1774
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 1234!@#$
-- name: 🇰🇷 韩国 (South Korea) 04 - dwt
   server: 132.226.226.189
   port: 50160
   udp: true
   type: hysteria2
   password: 1671a252e2a97dc2bda4e515475931da
-  sni: 132.226.226.189
+  sni: 'off'
   skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 05 - dwt
+- name: 🇰🇷 韩国 (South Korea) 04 - dwt
   server: 152.70.237.123
   port: 2053
   udp: true
   type: hysteria2
   password: maintell
-  sni: 'off'
+  sni: 152.70.237.123
   skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 06 - dwt
-  server: 151.245.106.49
-  port: 2053
-  udp: true
-  type: vless
-  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
-  tls: true
-  reality-opts:
-    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
-    short-id: c78cf8492031bfb0
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇰🇷 韩国 (South Korea) 07 - dwt
-  server: 152.67.200.82
-  port: 50160
-  udp: true
-  type: hysteria2
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  sni: www.bing.com
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 08 - dwt
-  server: 49.254.204.134
-  port: 1774
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 1234!@#$
-- name: 🇰🇷 韩国 (South Korea) 09 - dwt
-  server: 152.69.226.63
-  port: 25555
-  udp: true
-  type: vless
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇰🇷 韩国 (South Korea) 10 - dwt
+- name: 🇰🇷 韩国 (South Korea) 05 - dwt
   server: 132.145.80.230
   port: 80
   udp: true
@@ -92,6 +49,38 @@ proxies:
     path: /cctv13.m3u8
     headers:
       Host: 132.145.80.230
+- name: 🇰🇷 韩国 (South Korea) 06 - dwt
+  server: 27.102.129.91
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3904fbb9-6981-4269-9ee3-a05ca187f964
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U
+    short-id: 0a8811f9c2090394
+  servername: erp.earsheen.com
+  client-fingerprint: firefox
+- name: 🇰🇷 韩国 (South Korea) 07 - dwt
+  server: 152.69.226.63
+  port: 25555
+  udp: true
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 08 - dwt
+  server: 152.67.200.82
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  sni: vk.com
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -105,8 +94,6 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 06 - dwt
   - 🇰🇷 韩国 (South Korea) 07 - dwt
   - 🇰🇷 韩国 (South Korea) 08 - dwt
-  - 🇰🇷 韩国 (South Korea) 09 - dwt
-  - 🇰🇷 韩国 (South Korea) 10 - dwt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -120,7 +107,5 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 06 - dwt
   - 🇰🇷 韩国 (South Korea) 07 - dwt
   - 🇰🇷 韩国 (South Korea) 08 - dwt
-  - 🇰🇷 韩国 (South Korea) 09 - dwt
-  - 🇰🇷 韩国 (South Korea) 10 - dwt
 rules:
 - MATCH,PROXIES

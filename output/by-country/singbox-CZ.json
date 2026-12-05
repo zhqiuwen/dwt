@@ -40,7 +40,10 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/vless-ws"
+        "path": "/vless-ws",
+        "headers": {
+          "Host": "speedtestmark.com"
+        }
       }
     },
     {
