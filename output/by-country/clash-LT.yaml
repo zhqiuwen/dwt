@@ -12,12 +12,12 @@ proxies:
   cipher: aes-256-cfb
   password: xaupMUvhptwxdDUg
 - name: 🇱🇹 立陶宛 (Lithuania) 02 - dwt
-  server: 195.238.126.84
-  port: 9039
+  server: 195.238.126.20
+  port: 9068
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: qYEN5HX4JKeVCdEC
+  password: mwgRg9hRq3b4Qnwb
 - name: 🇱🇹 立陶宛 (Lithuania) 03 - dwt
   server: lt.glassgrove.cloud
   port: 443
