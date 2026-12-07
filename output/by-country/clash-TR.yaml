@@ -11,6 +11,13 @@ proxies:
   type: vless
   uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
 - name: 🇹🇷 土耳其 (Turkey) 02 - dwt
+  server: tr.subscriptionservice.ir
+  port: 2089
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
+- name: 🇹🇷 土耳其 (Turkey) 03 - dwt
   server: 194.87.41.228
   port: 443
   udp: true
@@ -24,6 +31,7 @@ proxy-groups:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - dwt
   - 🇹🇷 土耳其 (Turkey) 02 - dwt
+  - 🇹🇷 土耳其 (Turkey) 03 - dwt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -31,5 +39,6 @@ proxy-groups:
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - dwt
   - 🇹🇷 土耳其 (Turkey) 02 - dwt
+  - 🇹🇷 土耳其 (Turkey) 03 - dwt
 rules:
 - MATCH,PROXIES

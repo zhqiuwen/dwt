@@ -6,44 +6,6 @@
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 01 - dwt",
-      "server": "45.144.234.157",
-      "server_port": 14430,
-      "uuid": "59b0d30e-9b29-4fda-a35c-b2901ec32db7",
-      "transport": {
-        "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "45.144.234.157"
-        }
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇫🇮 芬兰 (Finland) 02 - dwt",
-      "server": "fi.alderfield.apruxdomain.xyz",
-      "server_port": 443,
-      "password": "96c05d38-f509-4968-8970-4a11918983ec",
-      "tls": {
-        "enabled": true,
-        "server_name": "fi.alderfield.apruxdomain.xyz",
-        "insecure": false
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇫🇮 芬兰 (Finland) 03 - dwt",
-      "server": "138.124.241.81",
-      "server_port": 443,
-      "password": "8bc569d4-ecad-4e0a-adda-4aabf731e1b0",
-      "tls": {
-        "enabled": true,
-        "server_name": "media.embrofree.org",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 04 - dwt",
       "server": "storage-finland.peregrine-sub.net",
       "server_port": 25353,
       "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
@@ -60,6 +22,53 @@
           "public_key": "lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY",
           "short_id": "664b92f5168dd1b4"
         }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 02 - dwt",
+      "server": "fi3.nucu4ka.space",
+      "server_port": 4443,
+      "uuid": "a7c34591-cc3c-49fb-a270-6f4ef8e12de3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "bobaibiba.site",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "s4PV1QA4WKqHma7AKJDTzzv5fJLg3b2BtmPVdk_0Qyg",
+          "short_id": "b6e0c5d0f2d5f45d"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 03 - dwt",
+      "server": "45.144.234.157",
+      "server_port": 14430,
+      "uuid": "59b0d30e-9b29-4fda-a35c-b2901ec32db7",
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "45.144.234.157"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇫🇮 芬兰 (Finland) 04 - dwt",
+      "server": "31.77.158.10",
+      "server_port": 5442,
+      "password": "e2deb670-12ed-400b-b962-a8d7bedc4c25",
+      "tls": {
+        "enabled": true,
+        "server_name": "fi.stopurban.ru",
+        "insecure": false
       }
     },
     {

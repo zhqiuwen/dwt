@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇫🇷 法国 (France) 01 - dwt",
-      "server": "198.244.201.129",
+      "server": "198.244.202.215",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -22,38 +22,14 @@
     {
       "type": "shadowsocks",
       "tag": "🇫🇷 法国 (France) 03 - dwt",
-      "server": "167.17.64.22",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "23.162.152.245",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "ySGkGhr2sKHV"
     },
     {
       "type": "shadowsocks",
       "tag": "🇫🇷 法国 (France) 04 - dwt",
-      "server": "38.109.228.110",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇫🇷 法国 (France) 05 - dwt",
-      "server": "172.99.189.142",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇫🇷 法国 (France) 06 - dwt",
-      "server": "167.17.64.175",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇫🇷 法国 (France) 07 - dwt",
       "server": "23.162.152.22",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -61,109 +37,51 @@
     },
     {
       "type": "shadowsocks",
+      "tag": "🇫🇷 法国 (France) 05 - dwt",
+      "server": "167.17.64.175",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇫🇷 法国 (France) 06 - dwt",
+      "server": "79.137.99.183",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇫🇷 法国 (France) 07 - dwt",
+      "server": "172.99.189.142",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
       "tag": "🇫🇷 法国 (France) 08 - dwt",
-      "server": "23.162.152.245",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "ySGkGhr2sKHV"
-    },
-    {
-      "type": "vmess",
-      "tag": "🇫🇷 法国 (France) 09 - dwt",
-      "server": "46.105.222.157",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇷 法国 (France) 10 - dwt",
-      "server": "138.124.70.41",
-      "server_port": 14430,
-      "uuid": "6cc745e3-4eb9-46c8-a4a1-85dee7b87edc",
-      "transport": {
-        "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "138.124.70.41"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇷 法国 (France) 11 - dwt",
-      "server": "9.247.23.243",
-      "server_port": 443,
-      "uuid": "3fca127d-f515-4afe-8742-32478fc784e4",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "crops-video.download",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
-          "short_id": ""
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇫🇷 法国 (France) 12 - dwt",
-      "server": "46.105.222.155",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
+      "server": "38.109.228.110",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "hysteria2",
-      "tag": "🇫🇷 法国 (France) 13 - dwt",
-      "server": "62.210.7.139",
-      "server_port": 60111,
-      "password": "github.com/Alvin9999-newpac/fanqiang",
+      "tag": "🇫🇷 法国 (France) 09 - dwt",
+      "server": "13.36.234.11",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "…",
+        "server_name": "off",
         "insecure": true
       }
     },
     {
       "type": "vless",
-      "tag": "🇫🇷 法国 (France) 14 - dwt",
-      "server": "62.210.91.2",
-      "server_port": 23576,
-      "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "fuck.rkn",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-          "short_id": "01"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇷 法国 (France) 15 - dwt",
+      "tag": "🇫🇷 法国 (France) 10 - dwt",
       "server": "62.210.91.10",
       "server_port": 23576,
       "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
@@ -184,92 +102,74 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇫🇷 法国 (France) 16 - dwt",
-      "server": "13.36.234.11",
-      "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "tag": "🇫🇷 法国 (France) 11 - dwt",
+      "server": "62.210.7.139",
+      "server_port": 60111,
+      "password": "github.com/Alvin9999-newpac/fanqiang",
       "tls": {
         "enabled": true,
-        "server_name": "13.36.234.11",
+        "server_name": "62.210.7.139",
         "insecure": true
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇫🇷 法国 (France) 17 - dwt",
-      "server": "91.134.35.72",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇫🇷 法国 (France) 18 - dwt",
-      "server": "162.19.82.57",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇫🇷 法国 (France) 19 - dwt",
-      "server": "23.162.152.127",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇫🇷 法国 (France) 20 - dwt",
-      "server": "46.105.222.153",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
+      "type": "shadowsocks",
+      "tag": "🇫🇷 法国 (France) 12 - dwt",
+      "server": "198.244.201.129",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vless",
-      "tag": "🇫🇷 法国 (France) 21 - dwt",
-      "server": "167.17.64.42",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "tag": "🇫🇷 法国 (France) 13 - dwt",
+      "server": "37.235.217.8",
+      "server_port": 443,
+      "uuid": "3fca127d-f515-4afe-8742-32478fc784e4",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
+        "server_name": "crops-video.download",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
+          "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
+          "short_id": ""
         }
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇫🇷 法国 (France) 14 - dwt",
+      "server": "46.105.222.156",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇫🇷 法国 (France) 15 - dwt",
+      "server": "46.105.222.155",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇫🇷 法国 (France) 22 - dwt",
+      "tag": "🇫🇷 法国 (France) 16 - dwt",
       "server": "172.99.189.133",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -290,7 +190,28 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇷 法国 (France) 23 - dwt",
+      "tag": "🇫🇷 法国 (France) 17 - dwt",
+      "server": "167.17.64.176",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇷 法国 (France) 18 - dwt",
       "server": "37.235.217.201",
       "server_port": 443,
       "uuid": "3fca127d-f515-4afe-8742-32478fc784e4",
@@ -310,6 +231,88 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇫🇷 法国 (France) 19 - dwt",
+      "server": "167.17.64.42",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇫🇷 法国 (France) 20 - dwt",
+      "server": "46.105.222.153",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇫🇷 法国 (France) 21 - dwt",
+      "server": "46.105.222.157",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇷 法国 (France) 22 - dwt",
+      "server": "62.210.91.2",
+      "server_port": 23576,
+      "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "fuck.rkn",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+          "short_id": "01"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇷 法国 (France) 23 - dwt",
+      "server": "ov-france1.09vpn.com",
+      "server_port": 80,
+      "uuid": "25f86cb1-2140-4085-abcb-c3a0ea7a4be0",
+      "transport": {
+        "type": "ws",
+        "path": "/vless/",
+        "headers": {
+          "Host": "ov-france1.09vpn.com"
+        }
+      }
+    },
+    {
       "type": "vmess",
       "tag": "🇫🇷 法国 (France) 24 - dwt",
       "server": "172.99.189.239",
@@ -323,9 +326,21 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "hysteria2",
       "tag": "🇫🇷 法国 (France) 25 - dwt",
-      "server": "46.105.222.156",
+      "server": "62.210.124.146",
+      "server_port": 22000,
+      "password": "dongtaiwang.com",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.microsoft.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇫🇷 法国 (France) 26 - dwt",
+      "server": "91.134.35.72",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -336,27 +351,40 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇫🇷 法国 (France) 27 - dwt",
+      "server": "177.202.118.69",
+      "server_port": 3356,
+      "uuid": "f4068b0c-ce37-4de2-9652-9e6dd86a5d49",
+      "tls": {
+        "enabled": true,
+        "server_name": "fr1-v6k.wcloud.su",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
+      }
+    },
+    {
       "type": "trojan",
-      "tag": "🇫🇷 法国 (France) 26 - dwt",
+      "tag": "🇫🇷 法国 (France) 28 - dwt",
       "server": "136.176.67.243",
       "server_port": 8443,
       "password": "3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV",
       "tls": {
         "enabled": true,
         "server_name": "fr.pipewer.com",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
+        "insecure": false
       }
     },
     {
       "type": "vless",
-      "tag": "🇫🇷 法国 (France) 27 - dwt",
+      "tag": "🇫🇷 法国 (France) 29 - dwt",
       "server": "212.16.92.154",
       "server_port": 443,
       "uuid": "3fca127d-f515-4afe-8742-32478fc784e4",
@@ -366,7 +394,7 @@
         "server_name": "crops-video.download",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -376,29 +404,30 @@
       }
     },
     {
-      "type": "trojan",
-      "tag": "🇫🇷 法国 (France) 28 - dwt",
-      "server": "v.bitfabric.cam",
-      "server_port": 2083,
-      "password": "7b3109586b86483e3cfbe7acf298df37",
+      "type": "vless",
+      "tag": "🇫🇷 法国 (France) 30 - dwt",
+      "server": "145.223.68.58",
+      "server_port": 443,
+      "uuid": "edb50d20-2d3e-4c1e-8a75-a17168a89aa5",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "v.bitfabric.cam",
-        "insecure": false,
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
+        "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg",
+          "short_id": "a44ff7d2e80213c2"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇫🇷 法国 (France) 29 - dwt",
-      "server": "fr3.starmy.store",
+      "tag": "🇫🇷 法国 (France) 31 - dwt",
+      "server": "194.122.84.180",
       "server_port": 443,
       "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
       "flow": "xtls-rprx-vision",
@@ -418,7 +447,41 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇷 法国 (France) 30 - dwt",
+      "tag": "🇫🇷 法国 (France) 32 - dwt",
+      "server": "edge.bookmai.com",
+      "server_port": 443,
+      "uuid": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "mother-earth.fyi",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
+          "short_id": ""
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇫🇷 法国 (France) 33 - dwt",
+      "server": "162.19.82.57",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇷 法国 (France) 34 - dwt",
       "server": "data.plumstatic.com",
       "server_port": 443,
       "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
@@ -433,9 +496,56 @@
       }
     },
     {
+      "type": "trojan",
+      "tag": "🇫🇷 法国 (France) 35 - dwt",
+      "server": "159.194.246.98",
+      "server_port": 8443,
+      "password": "5GLNLmNZFM",
+      "tls": {
+        "enabled": true,
+        "server_name": "159.194.246.98",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇫🇷 法国 (France) 36 - dwt",
+      "server": "77.216.138.73",
+      "server_port": 2083,
+      "password": "7b3109586b86483e3cfbe7acf298df37",
+      "tls": {
+        "enabled": true,
+        "server_name": "v.bitfabric.cam",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ]
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇫🇷 法国 (France) 37 - dwt",
+      "server": "159.194.246.98",
+      "server_port": 2083,
+      "password": "5GLNLmNZFM",
+      "tls": {
+        "enabled": true,
+        "server_name": "159.194.246.98",
+        "insecure": true
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇫🇷 法国 (France) 31 - dwt",
-      "server": "172.67.160.81",
+      "tag": "🇫🇷 法国 (France) 38 - dwt",
+      "server": "104.21.74.169",
       "server_port": 443,
       "uuid": "cbe3fc2b-e734-4ff1-a817-5a6b2a6a30d2",
       "tls": {
@@ -459,58 +569,8 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇫🇷 法国 (France) 32 - dwt",
-      "server": "198.244.202.215",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "vless",
-      "tag": "🇫🇷 法国 (France) 33 - dwt",
-      "server": "167.17.64.176",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇷 法国 (France) 34 - dwt",
-      "server": "nl-ams-ovh-03.kolhoz.fuck-rkn.xyz",
-      "server_port": 443,
-      "uuid": "3fca127d-f515-4afe-8742-32478fc784e4",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "crops-video.download",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
-          "short_id": ""
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇷 法国 (France) 35 - dwt",
+      "tag": "🇫🇷 法国 (France) 39 - dwt",
       "server": "161.97.160.224",
       "server_port": 443,
       "uuid": "b81b4d1b-7f20-48f1-82dc-d24bef898cab",
@@ -520,13 +580,26 @@
         "server_name": "passport.yandex.ru",
         "utls": {
           "enabled": true,
-          "fingerprint": ""
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
           "public_key": "33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0",
           "short_id": "e6"
         }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇫🇷 法国 (France) 40 - dwt",
+      "server": "23.162.152.127",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
@@ -568,7 +641,12 @@
         "🇫🇷 法国 (France) 32 - dwt",
         "🇫🇷 法国 (France) 33 - dwt",
         "🇫🇷 法国 (France) 34 - dwt",
-        "🇫🇷 法国 (France) 35 - dwt"
+        "🇫🇷 法国 (France) 35 - dwt",
+        "🇫🇷 法国 (France) 36 - dwt",
+        "🇫🇷 法国 (France) 37 - dwt",
+        "🇫🇷 法国 (France) 38 - dwt",
+        "🇫🇷 法国 (France) 39 - dwt",
+        "🇫🇷 法国 (France) 40 - dwt"
       ]
     },
     {
@@ -609,7 +687,12 @@
         "🇫🇷 法国 (France) 32 - dwt",
         "🇫🇷 法国 (France) 33 - dwt",
         "🇫🇷 法国 (France) 34 - dwt",
-        "🇫🇷 法国 (France) 35 - dwt"
+        "🇫🇷 法国 (France) 35 - dwt",
+        "🇫🇷 法国 (France) 36 - dwt",
+        "🇫🇷 法国 (France) 37 - dwt",
+        "🇫🇷 法国 (France) 38 - dwt",
+        "🇫🇷 法国 (France) 39 - dwt",
+        "🇫🇷 法国 (France) 40 - dwt"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

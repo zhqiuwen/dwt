@@ -20,23 +20,12 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇦🇪 阿联酋 (UAE) 03 - dwt",
-      "server": "217.60.147.54",
+      "server": "89.125.151.127",
       "server_port": 443,
-      "uuid": "c92f130b-7679-49eb-9473-8b6fea5dd0cf",
-      "tls": {
-        "enabled": true,
-        "server_name": "217.60.147.54",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      },
-      "transport": {
-        "type": "grpc"
-      }
+      "method": "chacha20-ietf-poly1305",
+      "password": "2RXtncRmxOCPnNJvr9E2Ko"
     },
     {
       "type": "vless",
@@ -60,12 +49,26 @@
       }
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇦🇪 阿联酋 (UAE) 05 - dwt",
-      "server": "89.125.151.127",
+      "server": "217.60.147.54",
       "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "2RXtncRmxOCPnNJvr9E2Ko"
+      "uuid": "c92f130b-7679-49eb-9473-8b6fea5dd0cf",
+      "tls": {
+        "enabled": true,
+        "server_name": "217.60.147.54",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
+      "transport": {
+        "type": "grpc"
+      }
     },
     {
       "type": "vless",
@@ -75,7 +78,10 @@
       "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
       "transport": {
         "type": "ws",
-        "path": "/vless"
+        "path": "/vless",
+        "headers": {
+          "Host": "95.174.68.188"
+        }
       }
     },
     {

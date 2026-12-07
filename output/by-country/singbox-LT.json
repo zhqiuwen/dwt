@@ -7,37 +7,13 @@
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 01 - dwt",
       "server": "195.238.126.20",
-      "server_port": 9086,
-      "method": "aes-256-cfb",
-      "password": "37Z4TFCYhfxcpc9Q"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 02 - dwt",
-      "server": "195.238.126.20",
-      "server_port": 9012,
-      "method": "aes-256-cfb",
-      "password": "xaupMUvhptwxdDUg"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 03 - dwt",
-      "server": "195.238.126.20",
       "server_port": 9078,
       "method": "aes-256-cfb",
       "password": "JCJpbRbQZNw9XFZG"
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 04 - dwt",
-      "server": "195.238.126.20",
-      "server_port": 9001,
-      "method": "aes-256-cfb",
-      "password": "UkXRsXvR6buDMG2Y"
-    },
-    {
       "type": "vless",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 05 - dwt",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 02 - dwt",
       "server": "lt.glassgrove.cloud",
       "server_port": 443,
       "uuid": "bb91dcce-035d-4759-b2d5-bd5bd63a283c",
@@ -47,7 +23,7 @@
         "server_name": "lt.glassgrove.cloud",
         "utls": {
           "enabled": true,
-          "fingerprint": ""
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -62,10 +38,7 @@
       "outbounds": [
         "auto",
         "🇱🇹 立陶宛 (Lithuania) 01 - dwt",
-        "🇱🇹 立陶宛 (Lithuania) 02 - dwt",
-        "🇱🇹 立陶宛 (Lithuania) 03 - dwt",
-        "🇱🇹 立陶宛 (Lithuania) 04 - dwt",
-        "🇱🇹 立陶宛 (Lithuania) 05 - dwt"
+        "🇱🇹 立陶宛 (Lithuania) 02 - dwt"
       ]
     },
     {
@@ -73,10 +46,7 @@
       "tag": "auto",
       "outbounds": [
         "🇱🇹 立陶宛 (Lithuania) 01 - dwt",
-        "🇱🇹 立陶宛 (Lithuania) 02 - dwt",
-        "🇱🇹 立陶宛 (Lithuania) 03 - dwt",
-        "🇱🇹 立陶宛 (Lithuania) 04 - dwt",
-        "🇱🇹 立陶宛 (Lithuania) 05 - dwt"
+        "🇱🇹 立陶宛 (Lithuania) 02 - dwt"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

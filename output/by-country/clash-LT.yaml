@@ -6,33 +6,12 @@ log-level: info
 proxies:
 - name: 🇱🇹 立陶宛 (Lithuania) 01 - dwt
   server: 195.238.126.20
-  port: 9086
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 37Z4TFCYhfxcpc9Q
-- name: 🇱🇹 立陶宛 (Lithuania) 02 - dwt
-  server: 195.238.126.20
-  port: 9012
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: xaupMUvhptwxdDUg
-- name: 🇱🇹 立陶宛 (Lithuania) 03 - dwt
-  server: 195.238.126.20
   port: 9078
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: JCJpbRbQZNw9XFZG
-- name: 🇱🇹 立陶宛 (Lithuania) 04 - dwt
-  server: 195.238.126.20
-  port: 9001
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: UkXRsXvR6buDMG2Y
-- name: 🇱🇹 立陶宛 (Lithuania) 05 - dwt
+- name: 🇱🇹 立陶宛 (Lithuania) 02 - dwt
   server: lt.glassgrove.cloud
   port: 443
   udp: true
@@ -44,7 +23,7 @@ proxies:
     public-key: QPj-ZKNv0duWyAyI8vbBedzxtoansEwxi9SF4XEJWjQ
     short-id: a1ab5a56bcca15
   servername: lt.glassgrove.cloud
-  client-fingerprint: ''
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -52,9 +31,6 @@ proxy-groups:
   - AUTO
   - 🇱🇹 立陶宛 (Lithuania) 01 - dwt
   - 🇱🇹 立陶宛 (Lithuania) 02 - dwt
-  - 🇱🇹 立陶宛 (Lithuania) 03 - dwt
-  - 🇱🇹 立陶宛 (Lithuania) 04 - dwt
-  - 🇱🇹 立陶宛 (Lithuania) 05 - dwt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -62,8 +38,5 @@ proxy-groups:
   proxies:
   - 🇱🇹 立陶宛 (Lithuania) 01 - dwt
   - 🇱🇹 立陶宛 (Lithuania) 02 - dwt
-  - 🇱🇹 立陶宛 (Lithuania) 03 - dwt
-  - 🇱🇹 立陶宛 (Lithuania) 04 - dwt
-  - 🇱🇹 立陶宛 (Lithuania) 05 - dwt
 rules:
 - MATCH,PROXIES

@@ -1,0 +1,46 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇪🇪 爱沙尼亚 (Estonia) 01 - dwt
+  server: 177.202.118.198
+  port: 3257
+  udp: true
+  type: vless
+  uuid: f4068b0c-ce37-4de2-9652-9e6dd86a5d49
+  tls: true
+  servername: ee1-g4i.wcloud.su
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: 🇪🇪 爱沙尼亚 (Estonia) 02 - dwt
+  server: render.com
+  port: 2095
+  udp: true
+  type: vless
+  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
+  network: httpupgrade
+  httpupgrade-opts:
+    path: /
+    headers:
+      Host: xn--alspeedtest.net.onlinewebsite24.ir
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇪🇪 爱沙尼亚 (Estonia) 01 - dwt
+  - 🇪🇪 爱沙尼亚 (Estonia) 02 - dwt
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇪🇪 爱沙尼亚 (Estonia) 01 - dwt
+  - 🇪🇪 爱沙尼亚 (Estonia) 02 - dwt
+rules:
+- MATCH,PROXIES
