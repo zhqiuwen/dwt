@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇪 阿联酋 (UAE) 01 - dwt",
-      "server": "151.241.19.36",
+      "server": "151.241.19.29",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇪 阿联酋 (UAE) 02 - dwt",
-      "server": "151.241.19.29",
+      "server": "151.241.19.36",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -30,6 +30,27 @@
     {
       "type": "vless",
       "tag": "🇦🇪 阿联酋 (UAE) 04 - dwt",
+      "server": "212.192.3.63",
+      "server_port": 9543,
+      "uuid": "ff893538-4260-4236-8a20-055e9d45c0ce",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "storage.yandexcloud.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
+          "short_id": "123abcdf"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 05 - dwt",
       "server": "144.31.130.140",
       "server_port": 443,
       "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
@@ -50,29 +71,21 @@
     },
     {
       "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 05 - dwt",
-      "server": "217.60.147.54",
-      "server_port": 443,
-      "uuid": "c92f130b-7679-49eb-9473-8b6fea5dd0cf",
-      "tls": {
-        "enabled": true,
-        "server_name": "217.60.147.54",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      },
+      "tag": "🇦🇪 阿联酋 (UAE) 06 - dwt",
+      "server": "84.235.244.108",
+      "server_port": 22573,
+      "uuid": "39947382-3212-41c9-bc3a-589574ac8b23",
       "transport": {
-        "type": "grpc"
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "uae.unixzone.us"
+        }
       }
     },
     {
       "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 06 - dwt",
+      "tag": "🇦🇪 阿联酋 (UAE) 07 - dwt",
       "server": "95.174.68.188",
       "server_port": 14430,
       "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
@@ -86,16 +99,18 @@
     },
     {
       "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 07 - dwt",
-      "server": "84.235.244.108",
-      "server_port": 22573,
-      "uuid": "39947382-3212-41c9-bc3a-589574ac8b23",
+      "tag": "🇦🇪 阿联酋 (UAE) 08 - dwt",
+      "server": "static.plumstatic.com",
+      "server_port": 443,
+      "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
+      "tls": {
+        "enabled": true,
+        "server_name": "static.plumstatic.com",
+        "insecure": false
+      },
       "transport": {
         "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "uae.unixzone.us"
-        }
+        "path": "/ws"
       }
     },
     {
@@ -109,7 +124,8 @@
         "🇦🇪 阿联酋 (UAE) 04 - dwt",
         "🇦🇪 阿联酋 (UAE) 05 - dwt",
         "🇦🇪 阿联酋 (UAE) 06 - dwt",
-        "🇦🇪 阿联酋 (UAE) 07 - dwt"
+        "🇦🇪 阿联酋 (UAE) 07 - dwt",
+        "🇦🇪 阿联酋 (UAE) 08 - dwt"
       ]
     },
     {
@@ -122,7 +138,8 @@
         "🇦🇪 阿联酋 (UAE) 04 - dwt",
         "🇦🇪 阿联酋 (UAE) 05 - dwt",
         "🇦🇪 阿联酋 (UAE) 06 - dwt",
-        "🇦🇪 阿联酋 (UAE) 07 - dwt"
+        "🇦🇪 阿联酋 (UAE) 07 - dwt",
+        "🇦🇪 阿联酋 (UAE) 08 - dwt"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
