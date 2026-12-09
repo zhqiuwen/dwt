@@ -28,6 +28,16 @@ proxies:
     short-id: 2c88f347d4db6b6c
   servername: 9a7c6ct.msk5.hopnode.icu
   client-fingerprint: ''
+- name: 🇷🇺 俄罗斯 (Russia) 03 - dwt
+  server: 81.177.219.9
+  port: 443
+  udp: true
+  type: vless
+  uuid: c7cfb9df-6669-0001-b067-a6cebd156aa9
+  tls: true
+  servername: qospnctxoflmacqsro.fcloudservices.site
+  skip-cert-verify: false
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -35,6 +45,7 @@ proxy-groups:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - dwt
   - 🇷🇺 俄罗斯 (Russia) 02 - dwt
+  - 🇷🇺 俄罗斯 (Russia) 03 - dwt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -42,5 +53,6 @@ proxy-groups:
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - dwt
   - 🇷🇺 俄罗斯 (Russia) 02 - dwt
+  - 🇷🇺 俄罗斯 (Russia) 03 - dwt
 rules:
 - MATCH,PROXIES

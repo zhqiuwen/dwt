@@ -4,16 +4,41 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 01 - dwt",
-      "server": "185.71.219.37",
-      "server_port": 2089,
-      "method": "chacha20-ietf-poly1305",
-      "password": "T199MCnogZBKi0QJdcSgUnoL3U9wl7t1"
+      "server": "144.31.130.96",
+      "server_port": 443,
+      "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "tr1.nfnpx.online",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I",
+          "short_id": "76fcb5564b425e62"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇹🇷 土耳其 (Turkey) 02 - dwt",
+      "server": "tr-bur-01.theunknows.com",
+      "server_port": 444,
+      "password": "a8dffcbf-d83e-4711-8694-3a865c39704f",
+      "tls": {
+        "enabled": true,
+        "server_name": "tr-bur-01.theunknows.com",
+        "insecure": false
+      }
     },
     {
       "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 02 - dwt",
+      "tag": "🇹🇷 土耳其 (Turkey) 03 - dwt",
       "server": "78.135.73.190",
       "server_port": 443,
       "uuid": "4f0a9990-90f4-44a4-ba9c-ea0ebc0a9e18",
@@ -38,25 +63,12 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 03 - dwt",
-      "server": "144.31.130.96",
-      "server_port": 443,
-      "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "tr1.nfnpx.online",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I",
-          "short_id": "76fcb5564b425e62"
-        }
-      }
+      "type": "shadowsocks",
+      "tag": "🇹🇷 土耳其 (Turkey) 04 - dwt",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 2089,
+      "method": "chacha20-ietf-poly1305",
+      "password": "bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH"
     },
     {
       "type": "selector",
@@ -65,7 +77,8 @@
         "auto",
         "🇹🇷 土耳其 (Turkey) 01 - dwt",
         "🇹🇷 土耳其 (Turkey) 02 - dwt",
-        "🇹🇷 土耳其 (Turkey) 03 - dwt"
+        "🇹🇷 土耳其 (Turkey) 03 - dwt",
+        "🇹🇷 土耳其 (Turkey) 04 - dwt"
       ]
     },
     {
@@ -74,7 +87,8 @@
       "outbounds": [
         "🇹🇷 土耳其 (Turkey) 01 - dwt",
         "🇹🇷 土耳其 (Turkey) 02 - dwt",
-        "🇹🇷 土耳其 (Turkey) 03 - dwt"
+        "🇹🇷 土耳其 (Turkey) 03 - dwt",
+        "🇹🇷 土耳其 (Turkey) 04 - dwt"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
