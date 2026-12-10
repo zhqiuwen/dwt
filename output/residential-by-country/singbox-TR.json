@@ -5,21 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇨🇿 捷克 (Czech) 01 - dwt",
-      "server": "95.182.80.144",
-      "server_port": 8443,
-      "uuid": "2db97b2a-8ce7-484c-99b2-51d96e563937",
+      "tag": "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - dwt",
+      "server": "84.75.64.207",
+      "server_port": 443,
+      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.speedtest.net",
+        "server_name": "6eceedt.tr2.safetunn.shop",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI",
-          "short_id": "52c46bf7fdd3b5be"
+          "public_key": "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY",
+          "short_id": "35743ad235e9b7aa"
         }
       }
     },
@@ -28,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇿 捷克 (Czech) 01 - dwt"
+        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - dwt"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇿 捷克 (Czech) 01 - dwt"
+        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - dwt"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

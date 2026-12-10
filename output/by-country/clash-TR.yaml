@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - dwt
+  server: 107.161.174.215
+  port: 2089
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
+- name: 🇹🇷 土耳其 (Turkey) 02 - dwt
   server: 144.31.130.96
   port: 443
   udp: true
@@ -17,15 +24,22 @@ proxies:
     short-id: 76fcb5564b425e62
   servername: tr1.nfnpx.online
   client-fingerprint: chrome
-- name: 🇹🇷 土耳其 (Turkey) 02 - dwt
-  server: tr-bur-01.theunknows.com
-  port: 444
-  udp: true
-  type: hysteria2
-  password: a8dffcbf-d83e-4711-8694-3a865c39704f
-  sni: tr-bur-01.theunknows.com
-  skip-cert-verify: false
 - name: 🇹🇷 土耳其 (Turkey) 03 - dwt
+  server: 45.141.148.251
+  port: 2087
+  udp: true
+  type: vless
+  uuid: a12875f4-5f79-463c-8f16-6b4099ccb24c
+  tls: true
+  servername: 45.141.148.251
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /yt-28aa510a
+    headers:
+      Host: 45.141.148.251
+- name: 🇹🇷 土耳其 (Turkey) 04 - dwt
   server: 78.135.73.190
   port: 443
   udp: true
@@ -34,19 +48,11 @@ proxies:
   tls: true
   servername: direct-turkey.gamecenter-apple.info
   skip-cert-verify: false
-  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /2PDrNF7CCXQrRUSXflJ1Mw3l
     headers:
       Host: direct-turkey.gamecenter-apple.info
-- name: 🇹🇷 土耳其 (Turkey) 04 - dwt
-  server: tr.subscriptionservice.ir
-  port: 2089
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
 proxy-groups:
 - name: PROXIES
   type: select
