@@ -16,9 +16,9 @@ proxies:
     public-key: D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA
     short-id: 29ec2393169cc890
   servername: betmenvpn.store
-  client-fingerprint: chrome
+  client-fingerprint: random
 - name: 🇸🇨 塞舌尔 (Seychelles) 02 - dwt
-  server: leviko-de0840.shopingggg.ir
+  server: 45.145.56.45
   port: 443
   udp: true
   type: vless
@@ -30,24 +30,16 @@ proxies:
   grpc-opts:
     grpc-service-name: ''
 - name: 🇸🇨 塞舌尔 (Seychelles) 03 - dwt
-  server: 132.243.223.7
+  server: 31.77.138.59
   port: 443
   udp: true
   type: trojan
-  password: RYu8qCUwDP80Ts6d36977u6o0ea1qb0U
+  password: wmE07TDrSE4z1-c6weJurQP827HLp6wQ
   sni: fl.global-cdn.org
   skip-cert-verify: false
   network: grpc
   grpc-opts:
     grpc-service-name: ajv
-- name: 🇸🇨 塞舌尔 (Seychelles) 04 - dwt
-  server: 156.226.174.41
-  port: 3232
-  udp: true
-  type: trojan
-  password: afb659e0-ffab-471e-b682-696f8c5b3c47
-  sni: t29.emnode.top
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -56,7 +48,6 @@ proxy-groups:
   - 🇸🇨 塞舌尔 (Seychelles) 01 - dwt
   - 🇸🇨 塞舌尔 (Seychelles) 02 - dwt
   - 🇸🇨 塞舌尔 (Seychelles) 03 - dwt
-  - 🇸🇨 塞舌尔 (Seychelles) 04 - dwt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -65,6 +56,5 @@ proxy-groups:
   - 🇸🇨 塞舌尔 (Seychelles) 01 - dwt
   - 🇸🇨 塞舌尔 (Seychelles) 02 - dwt
   - 🇸🇨 塞舌尔 (Seychelles) 03 - dwt
-  - 🇸🇨 塞舌尔 (Seychelles) 04 - dwt
 rules:
 - MATCH,PROXIES
