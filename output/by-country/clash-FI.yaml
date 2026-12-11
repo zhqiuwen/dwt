@@ -11,32 +11,51 @@ proxies:
   type: vless
   uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
 - name: 🇫🇮 芬兰 (Finland) 02 - dwt
-  server: 151.245.139.15
-  port: 2053
+  server: 85.192.48.101
+  port: 443
   udp: true
   type: vless
-  uuid: b5bf9485-f066-448d-afb6-ad4a003573cd
-  tls: true
-  servername: d-fi3.mixerobxod.site
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /e836aaccf195
-    headers:
-      Host: d-fi3.mixerobxod.site
-- name: 🇫🇮 芬兰 (Finland) 03 - dwt
-  server: storage-finland.peregrine-sub.net
-  port: 25353
-  udp: true
-  type: vless
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  uuid: 4d8c4a3b-eb7a-139b-b0a6-18597bca5c11
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY
-    short-id: 664b92f5168dd1b4
-  servername: storage-finland.peregrine-sub.net
+    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
+    short-id: c47eebaddf019503
+  servername: fin1.nfnpx.online
   client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 03 - dwt
+  server: 45.15.165.61
+  port: 443
+  udp: true
+  type: vless
+  uuid: fab71197-5598-4a76-bbae-2fa987aee399
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0
+    short-id: 2d68a3ea032368b8
+  servername: fi.nepulsed.org
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 04 - dwt
+  server: leviko-fi9955.shopingggg.ir
+  port: 40647
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+- name: 🇫🇮 芬兰 (Finland) 05 - dwt
+  server: 77.83.247.149
+  port: 443
+  udp: true
+  type: vless
+  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
+    short-id: 1b430b2d
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -45,6 +64,8 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 01 - dwt
   - 🇫🇮 芬兰 (Finland) 02 - dwt
   - 🇫🇮 芬兰 (Finland) 03 - dwt
+  - 🇫🇮 芬兰 (Finland) 04 - dwt
+  - 🇫🇮 芬兰 (Finland) 05 - dwt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -53,5 +74,7 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 01 - dwt
   - 🇫🇮 芬兰 (Finland) 02 - dwt
   - 🇫🇮 芬兰 (Finland) 03 - dwt
+  - 🇫🇮 芬兰 (Finland) 04 - dwt
+  - 🇫🇮 芬兰 (Finland) 05 - dwt
 rules:
 - MATCH,PROXIES

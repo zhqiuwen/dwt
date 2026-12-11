@@ -17,17 +17,26 @@ proxies:
     short-id: 76fcb5564b425e62
   servername: tr1.nfnpx.online
   client-fingerprint: chrome
+- name: 🇹🇷 土耳其 (Turkey) 02 - dwt
+  server: trtn.fusetea.ir
+  port: 4050
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: -f7a0Ot25UHgeN1BRFSrgsvDKkwJXYC8
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - dwt
+  - 🇹🇷 土耳其 (Turkey) 02 - dwt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - dwt
+  - 🇹🇷 土耳其 (Turkey) 02 - dwt
 rules:
 - MATCH,PROXIES
