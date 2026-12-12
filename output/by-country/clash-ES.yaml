@@ -13,26 +13,68 @@ proxies:
   password: M3t2ZEQcMGRWBjRa
 - name: 🇪🇸 西班牙 (Spain) 02 - dwt
   server: 5.188.181.201
-  port: 9001
+  port: 9027
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: UkXRsXvR6buDMG2Y
+  password: EXN3S3eQpjE7EJu8
 - name: 🇪🇸 西班牙 (Spain) 03 - dwt
   server: 5.188.181.201
-  port: 9054
+  port: 9029
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: VcFuyXvND2yQWSFY
+  password: dU3DSNS8wYPXzEKw
 - name: 🇪🇸 西班牙 (Spain) 04 - dwt
+  server: 5.188.181.201
+  port: 9030
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: GeregetR8cvQHzYr
+- name: 🇪🇸 西班牙 (Spain) 05 - dwt
+  server: 5.188.181.201
+  port: 9020
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: BNmAXXxAHYpTRdzu
+- name: 🇪🇸 西班牙 (Spain) 06 - dwt
+  server: 5.188.181.201
+  port: 9005
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: ZET59LF6DvCC8KVt
+- name: 🇪🇸 西班牙 (Spain) 07 - dwt
+  server: 194.87.23.13
+  port: 8388
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: F5nlhAUViBoxeX43
+- name: 🇪🇸 西班牙 (Spain) 08 - dwt
+  server: 5.188.181.201
+  port: 9014
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: KnJGad3FqTvjqbaX
+- name: 🇪🇸 西班牙 (Spain) 09 - dwt
   server: 108.181.121.170
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: qItG8SueYQcP
-- name: 🇪🇸 西班牙 (Spain) 05 - dwt
+- name: 🇪🇸 西班牙 (Spain) 10 - dwt
+  server: 108.181.121.178
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: WSyL4XTwNsdv
+- name: 🇪🇸 西班牙 (Spain) 11 - dwt
   server: 212.227.235.66
   port: 2053
   udp: true
@@ -44,13 +86,19 @@ proxies:
     short-id: 385366c80310403d
   servername: www.apple.com
   client-fingerprint: safari
-- name: 🇪🇸 西班牙 (Spain) 06 - dwt
-  server: 108.181.121.178
+- name: 🇪🇸 西班牙 (Spain) 12 - dwt
+  server: 46.28.71.247
   port: 443
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: WSyL4XTwNsdv
+  type: vless
+  uuid: 12c53e32-e589-47d6-b857-e4132294f767
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE
+    short-id: 0dfc23fe80778c00
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -62,6 +110,12 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 04 - dwt
   - 🇪🇸 西班牙 (Spain) 05 - dwt
   - 🇪🇸 西班牙 (Spain) 06 - dwt
+  - 🇪🇸 西班牙 (Spain) 07 - dwt
+  - 🇪🇸 西班牙 (Spain) 08 - dwt
+  - 🇪🇸 西班牙 (Spain) 09 - dwt
+  - 🇪🇸 西班牙 (Spain) 10 - dwt
+  - 🇪🇸 西班牙 (Spain) 11 - dwt
+  - 🇪🇸 西班牙 (Spain) 12 - dwt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -73,5 +127,11 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 04 - dwt
   - 🇪🇸 西班牙 (Spain) 05 - dwt
   - 🇪🇸 西班牙 (Spain) 06 - dwt
+  - 🇪🇸 西班牙 (Spain) 07 - dwt
+  - 🇪🇸 西班牙 (Spain) 08 - dwt
+  - 🇪🇸 西班牙 (Spain) 09 - dwt
+  - 🇪🇸 西班牙 (Spain) 10 - dwt
+  - 🇪🇸 西班牙 (Spain) 11 - dwt
+  - 🇪🇸 西班牙 (Spain) 12 - dwt
 rules:
 - MATCH,PROXIES
