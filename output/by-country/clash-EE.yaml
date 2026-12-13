@@ -5,20 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 (Estonia) 01 - dwt
-  server: c0i7av4nfj4.country-300.de-nfast.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: f0cfa810-165b-4dd4-8aa3-6047f4f2a8c2
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: -tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw
-    short-id: '50'
-  servername: nl.olonhotablegame.ru
-  client-fingerprint: qq
-- name: 🇪🇪 爱沙尼亚 (Estonia) 02 - dwt
-  server: 196.198.111.205
+  server: 196.198.111.206
   port: 8443
   udp: true
   type: vless
@@ -28,22 +15,20 @@ proxies:
   servername: 6b128932-v4.cervantes.org.uk
   skip-cert-verify: false
   client-fingerprint: chrome
-- name: 🇪🇪 爱沙尼亚 (Estonia) 03 - dwt
-  server: 2.27.243.120
+- name: 🇪🇪 爱沙尼亚 (Estonia) 02 - dwt
+  server: 79.182.72.146
   port: 443
   udp: true
   type: vless
-  uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  flow: xtls-rprx-vision
   tls: true
-  servername: germanyhetz.onlineblog.ir
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: httpupgrade
-  httpupgrade-opts:
-    path: /
-    headers:
-      Host: ''
-- name: 🇪🇪 爱沙尼亚 (Estonia) 04 - dwt
+  reality-opts:
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
+  servername: 6eceedt.tr2.safetunn.shop
+  client-fingerprint: firefox
+- name: 🇪🇪 爱沙尼亚 (Estonia) 03 - dwt
   server: 216.24.57.1
   port: 2095
   udp: true
@@ -62,7 +47,6 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - dwt
   - 🇪🇪 爱沙尼亚 (Estonia) 02 - dwt
   - 🇪🇪 爱沙尼亚 (Estonia) 03 - dwt
-  - 🇪🇪 爱沙尼亚 (Estonia) 04 - dwt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -71,6 +55,5 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - dwt
   - 🇪🇪 爱沙尼亚 (Estonia) 02 - dwt
   - 🇪🇪 爱沙尼亚 (Estonia) 03 - dwt
-  - 🇪🇪 爱沙尼亚 (Estonia) 04 - dwt
 rules:
 - MATCH,PROXIES

@@ -4,12 +4,12 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇹🇷 土耳其 (Turkey) 01 - dwt",
-      "server": "shieldheart.safezone.cv",
-      "server_port": 7030,
-      "uuid": "Telegram_MojiVPN",
-      "security": "auto"
+      "server": "trtn.fusetea.ir",
+      "server_port": 4050,
+      "method": "chacha20-ietf-poly1305",
+      "password": "-f7a0Ot25UHgeN1BRFSrgsvDKkwJXYC8"
     },
     {
       "type": "selector",
