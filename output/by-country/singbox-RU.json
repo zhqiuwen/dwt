@@ -12,7 +12,11 @@
       "tls": {
         "enabled": true,
         "server_name": "myrtle-sound.cdn.cachefleet.com",
-        "insecure": false
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       },
       "transport": {
         "type": "grpc",
@@ -25,7 +29,7 @@
       "server": "130.49.189.158",
       "server_port": 43558,
       "method": "chacha20-ietf-poly1305",
-      "password": "yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU="
+      "password": "0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw="
     },
     {
       "type": "hysteria2",
@@ -42,48 +46,25 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 04 - dwt",
-      "server": "176.109.108.223",
+      "server": "3ac64dg.msk5.hopnode.icu",
       "server_port": 443,
-      "uuid": "2c503dae-01ce-48f3-9cca-2bfd360d0e5a",
-      "flow": "xtls-rprx-vision",
+      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
       "tls": {
         "enabled": true,
-        "server_name": "user-ru24.nfnpx.online",
+        "server_name": "3ac64dg.msk5.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": ""
         },
         "reality": {
           "enabled": true,
-          "public_key": "CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30",
-          "short_id": "ce4cd8d433634055"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 05 - dwt",
-      "server": "185.178.208.167",
-      "server_port": 443,
-      "uuid": "22d00afb-5cfd-0001-b0f1-f5905bd9b6af",
-      "tls": {
-        "enabled": true,
-        "server_name": "bioton-trade.ru",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
+          "public_key": "4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0",
+          "short_id": "36042356472229fd"
         }
       },
       "transport": {
-        "type": "ws",
-        "path": "/session-ws",
-        "headers": {
-          "Host": "fade.api.14887277.xyz"
-        }
+        "type": "grpc",
+        "service_name": "df15f9ab7ee1"
       }
     },
     {
@@ -94,8 +75,7 @@
         "🇷🇺 俄罗斯 (Russia) 01 - dwt",
         "🇷🇺 俄罗斯 (Russia) 02 - dwt",
         "🇷🇺 俄罗斯 (Russia) 03 - dwt",
-        "🇷🇺 俄罗斯 (Russia) 04 - dwt",
-        "🇷🇺 俄罗斯 (Russia) 05 - dwt"
+        "🇷🇺 俄罗斯 (Russia) 04 - dwt"
       ]
     },
     {
@@ -105,8 +85,7 @@
         "🇷🇺 俄罗斯 (Russia) 01 - dwt",
         "🇷🇺 俄罗斯 (Russia) 02 - dwt",
         "🇷🇺 俄罗斯 (Russia) 03 - dwt",
-        "🇷🇺 俄罗斯 (Russia) 04 - dwt",
-        "🇷🇺 俄罗斯 (Russia) 05 - dwt"
+        "🇷🇺 俄罗斯 (Russia) 04 - dwt"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

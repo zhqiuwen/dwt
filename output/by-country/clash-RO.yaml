@@ -4,30 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - dwt
-  server: 154.9.247.40
+- name: 🇷🇴 罗马尼亚 (Romania) 01 - dwt
+  server: s-gertea.daily-basket.net
   port: 443
   udp: true
   type: vless
-  uuid: 3963f2bd-4aea-4461-b8e5-d485c76de9ce
+  uuid: 06af36e3-0d6e-48f0-b450-d1b08171f93f
   flow: xtls-rprx-vision
   tls: true
-  reality-opts:
-    public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
-    short-id: 67e88077ab331caa
-  servername: www.cloudflare.com
+  servername: s-gertea.daily-basket.net
+  skip-cert-verify: false
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - dwt
+  - 🇷🇴 罗马尼亚 (Romania) 01 - dwt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - dwt
+  - 🇷🇴 罗马尼亚 (Romania) 01 - dwt
 rules:
 - MATCH,PROXIES

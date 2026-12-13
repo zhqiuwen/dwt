@@ -4,16 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - dwt",
-      "server": "trtn.fusetea.ir",
-      "server_port": 4050,
-      "method": "chacha20-ietf-poly1305",
-      "password": "-f7a0Ot25UHgeN1BRFSrgsvDKkwJXYC8"
-    },
-    {
       "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 02 (移动家宽) - dwt",
+      "tag": "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - dwt",
       "server": "188.132.174.106",
       "server_port": 443,
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
@@ -37,16 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - dwt",
-        "🇹🇷 土耳其 (Turkey) 02 (移动家宽) - dwt"
+        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - dwt"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - dwt",
-        "🇹🇷 土耳其 (Turkey) 02 (移动家宽) - dwt"
+        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - dwt"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
