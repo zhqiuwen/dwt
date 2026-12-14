@@ -9,14 +9,14 @@ proxies:
   port: 80
   udp: true
   type: vless
-  uuid: 75af387f-99c5-47a8-9f1b-1eb9703a5707
+  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
   network: ws
   ws-opts:
-    path: /pro
+    path: /yay
     headers:
-      Host: d3ovxdam53bl8f.cloudfront.net
+      Host: d37bawnvqx75hf.cloudfront.net
 - name: 🇹🇭 泰国 (Thailand) 02 - dwt
-  server: 99.86.77.80
+  server: 13.227.65.57
   port: 80
   udp: true
   type: vless
@@ -26,6 +26,14 @@ proxies:
     path: /zaya
     headers:
       Host: d18hybc8il36ui.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 03 - dwt
+  server: 43.152.242.198
+  port: 39796
+  udp: true
+  type: vmess
+  uuid: e30edbbd-c5cf-4547-ec6b-4496a7fa643f
+  alterId: 0
+  cipher: auto
 proxy-groups:
 - name: PROXIES
   type: select
@@ -33,6 +41,7 @@ proxy-groups:
   - AUTO
   - 🇹🇭 泰国 (Thailand) 01 - dwt
   - 🇹🇭 泰国 (Thailand) 02 - dwt
+  - 🇹🇭 泰国 (Thailand) 03 - dwt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -40,5 +49,6 @@ proxy-groups:
   proxies:
   - 🇹🇭 泰国 (Thailand) 01 - dwt
   - 🇹🇭 泰国 (Thailand) 02 - dwt
+  - 🇹🇭 泰国 (Thailand) 03 - dwt
 rules:
 - MATCH,PROXIES

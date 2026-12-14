@@ -5,6 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 捷克 (Czech) 01 - dwt
+  server: 95.182.80.144
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 2db97b2a-8ce7-484c-99b2-51d96e563937
+  tls: true
+  reality-opts:
+    public-key: yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI
+    short-id: 52c46bf7fdd3b5be
+  servername: www.speedtest.net
+  client-fingerprint: chrome
+- name: 🇨🇿 捷克 (Czech) 02 - dwt
   server: 103.112.70.144
   port: 34812
   udp: true
@@ -19,18 +31,6 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 7acacc2cc9d3
-- name: 🇨🇿 捷克 (Czech) 02 - dwt
-  server: 95.182.80.144
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 2db97b2a-8ce7-484c-99b2-51d96e563937
-  tls: true
-  reality-opts:
-    public-key: yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI
-    short-id: 52c46bf7fdd3b5be
-  servername: www.speedtest.net
-  client-fingerprint: chrome
 - name: 🇨🇿 捷克 (Czech) 03 - dwt
   server: 103.200.28.8
   port: 25812
