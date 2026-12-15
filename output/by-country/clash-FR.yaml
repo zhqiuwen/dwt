@@ -5,59 +5,69 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇷 法国 (France) 01 - dwt
-  server: 167.17.64.27
+  server: 198.244.201.129
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 02 - dwt
-  server: 79.137.99.183
+  server: 198.244.202.215
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 03 - dwt
-  server: 167.17.64.22
+  server: 79.137.99.183
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 04 - dwt
-  server: 172.99.189.142
+  server: 167.17.64.22
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 05 - dwt
-  server: 38.109.228.110
+  server: 167.17.64.27
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 06 - dwt
-  server: 167.17.64.175
+  server: 23.162.152.22
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 07 - dwt
-  server: 46.105.222.153
-  port: 1270
+  server: 172.99.189.142
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 08 - dwt
+  server: 167.17.64.175
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国 (France) 09 - dwt
+  server: 23.162.152.245
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: ySGkGhr2sKHV
+- name: 🇫🇷 法国 (France) 10 - dwt
   server: 46.105.222.155
   port: 1270
   udp: true
@@ -68,34 +78,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 09 - dwt
-  server: 13.36.234.11
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 'off'
-  skip-cert-verify: true
-- name: 🇫🇷 法国 (France) 10 - dwt
-  server: 172.99.189.239
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 11 - dwt
-  server: 23.162.152.245
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: ySGkGhr2sKHV
-- name: 🇫🇷 法国 (France) 12 - dwt
-  server: 23.162.152.127
+  server: 162.19.82.57
   port: 1270
   udp: true
   type: vmess
@@ -105,28 +89,20 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 13 - dwt
-  server: 62.210.91.10
-  port: 23576
+- name: 🇫🇷 法国 (France) 12 - dwt
+  server: 51.77.217.70
+  port: 2053
   udp: true
   type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  flow: xtls-rprx-vision
+  uuid: d4ff3428-d624-4ce6-837a-713b14d3841d
   tls: true
   reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  servername: fuck.rkn
+    public-key: ekzDelSQeyL_mkDLybS2AbFV4Iw5zA632HfEmAUnSHA
+    short-id: a20cbc598110b179
+  servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 14 - dwt
-  server: 23.162.152.22
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 15 - dwt
-  server: 46.105.222.157
+- name: 🇫🇷 法国 (France) 13 - dwt
+  server: 91.134.35.72
   port: 1270
   udp: true
   type: vmess
@@ -136,7 +112,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 16 - dwt
+- name: 🇫🇷 法国 (France) 14 - dwt
   server: 62.210.91.2
   port: 23576
   udp: true
@@ -149,8 +125,8 @@ proxies:
     short-id: '01'
   servername: fuck.rkn
   client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 17 - dwt
-  server: 91.134.35.72
+- name: 🇫🇷 法国 (France) 15 - dwt
+  server: 79.137.99.183
   port: 1270
   udp: true
   type: vmess
@@ -160,27 +136,91 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 16 - dwt
+  server: 46.105.222.157
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 17 - dwt
+  server: 62.210.91.10
+  port: 23576
+  udp: true
+  type: vless
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  servername: fuck.rkn
+  client-fingerprint: chrome
 - name: 🇫🇷 法国 (France) 18 - dwt
   server: 62.210.7.139
   port: 60111
   udp: true
   type: hysteria2
   password: github.com/Alvin9999-newpac/fanqiang
-  sni: t.me
+  sni: www.bing.com
   skip-cert-verify: true
 - name: 🇫🇷 法国 (France) 19 - dwt
-  server: 51.77.217.70
-  port: 2053
+  server: 13.36.234.11
+  port: 443
   udp: true
-  type: vless
-  uuid: d4ff3428-d624-4ce6-837a-713b14d3841d
-  tls: true
-  reality-opts:
-    public-key: ekzDelSQeyL_mkDLybS2AbFV4Iw5zA632HfEmAUnSHA
-    short-id: a20cbc598110b179
-  servername: www.cloudflare.com
-  client-fingerprint: random
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-fr-001.fastervpn.world
+  skip-cert-verify: true
 - name: 🇫🇷 法国 (France) 20 - dwt
+  server: 46.105.222.156
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 21 - dwt
+  server: 23.162.152.127
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 22 - dwt
+  server: 46.105.222.153
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 23 - dwt
+  server: 172.99.189.239
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 24 - dwt
   server: edge.bookmai.com
   port: 443
   udp: true
@@ -192,42 +232,7 @@ proxies:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
   servername: mother-earth.fyi
   client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 21 - dwt
-  server: 162.19.82.57
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 22 - dwt
-  server: 79.137.99.183
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 23 - dwt
-  server: 172.99.189.133
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇫🇷 法国 (France) 24 - dwt
+- name: 🇫🇷 法国 (France) 25 - dwt
   server: 54.37.136.194
   port: 2053
   udp: true
@@ -238,42 +243,8 @@ proxies:
     public-key: pm3ipyg_kGjvoIz3_y1nm4BnrknM6JevsjKPv9kgWw8
     short-id: c11f8da39d01266b
   servername: www.apple.com
-  client-fingerprint: random
-- name: 🇫🇷 法国 (France) 25 - dwt
-  server: 46.105.222.156
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 26 - dwt
-  server: 3.173.129.196
-  port: 443
-  udp: true
-  type: vless
-  uuid: ebc5571a-201c-4598-a126-484dc4e8a351
-  tls: true
-  servername: d14jyezfrcyf60.cloudfront.net
-  skip-cert-verify: false
   client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: d14jyezfrcyf60.cloudfront.net
-- name: 🇫🇷 法国 (France) 27 - dwt
-  server: 62.210.124.146
-  port: 22000
-  udp: true
-  type: hysteria2
-  password: dongtaiwang.com
-  sni: www.microsoft.com
-  skip-cert-verify: true
-- name: 🇫🇷 法国 (France) 28 - dwt
+- name: 🇫🇷 法国 (France) 26 - dwt
   server: 161.97.160.224
   port: 443
   udp: true
@@ -286,20 +257,22 @@ proxies:
     short-id: e6
   servername: passport.yandex.ru
   client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 29 - dwt
-  server: 167.17.64.42
-  port: 52014
+- name: 🇫🇷 法国 (France) 27 - dwt
+  server: 62.210.124.146
+  port: 22000
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: firefox
-- name: 🇫🇷 法国 (France) 30 - dwt
+  type: hysteria2
+  password: dongtaiwang.com
+  sni: www.microsoft.com
+  skip-cert-verify: true
+- name: 🇫🇷 法国 (France) 28 - dwt
+  server: 38.109.228.110
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国 (France) 29 - dwt
   server: 167.17.64.176
   port: 52014
   udp: true
@@ -312,35 +285,19 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 31 - dwt
-  server: 198.244.201.129
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 32 - dwt
-  server: 198.244.202.215
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 33 - dwt
-  server: 169.58.236.100
-  port: 443
+- name: 🇫🇷 法国 (France) 30 - dwt
+  server: 167.17.64.42
+  port: 52014
   udp: true
   type: vless
-  uuid: 27f173b9-dccb-4f67-858a-a728bc26f1b1
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  servername: testas.hspro.xyz
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: testas.hspro.xyz
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -376,9 +333,6 @@ proxy-groups:
   - 🇫🇷 法国 (France) 28 - dwt
   - 🇫🇷 法国 (France) 29 - dwt
   - 🇫🇷 法国 (France) 30 - dwt
-  - 🇫🇷 法国 (France) 31 - dwt
-  - 🇫🇷 法国 (France) 32 - dwt
-  - 🇫🇷 法国 (France) 33 - dwt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -414,8 +368,5 @@ proxy-groups:
   - 🇫🇷 法国 (France) 28 - dwt
   - 🇫🇷 法国 (France) 29 - dwt
   - 🇫🇷 法国 (France) 30 - dwt
-  - 🇫🇷 法国 (France) 31 - dwt
-  - 🇫🇷 法国 (France) 32 - dwt
-  - 🇫🇷 法国 (France) 33 - dwt
 rules:
 - MATCH,PROXIES

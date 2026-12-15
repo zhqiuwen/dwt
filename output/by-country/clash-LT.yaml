@@ -6,11 +6,11 @@ log-level: info
 proxies:
 - name: 🇱🇹 立陶宛 (Lithuania) 01 - dwt
   server: 195.238.126.20
-  port: 9078
+  port: 9001
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: JCJpbRbQZNw9XFZG
+  password: UkXRsXvR6buDMG2Y
 - name: 🇱🇹 立陶宛 (Lithuania) 02 - dwt
   server: 195.238.126.20
   port: 9002
@@ -20,11 +20,11 @@ proxies:
   password: b8KkNDjEd5QqFyRm
 - name: 🇱🇹 立陶宛 (Lithuania) 03 - dwt
   server: 195.238.126.20
-  port: 9045
+  port: 9012
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: Lp27rqyJq72bZsqX
+  password: xaupMUvhptwxdDUg
 - name: 🇱🇹 立陶宛 (Lithuania) 04 - dwt
   server: 195.238.126.20
   port: 9086
@@ -41,36 +41,29 @@ proxies:
   password: M3t2ZEQcMGRWBjRa
 - name: 🇱🇹 立陶宛 (Lithuania) 06 - dwt
   server: 195.238.126.20
-  port: 9008
+  port: 9078
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: y9VURyNzJWNRYEGQ
+  password: JCJpbRbQZNw9XFZG
 - name: 🇱🇹 立陶宛 (Lithuania) 07 - dwt
   server: 195.238.126.20
-  port: 9012
+  port: 9045
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: xaupMUvhptwxdDUg
+  password: Lp27rqyJq72bZsqX
 - name: 🇱🇹 立陶宛 (Lithuania) 08 - dwt
-  server: 195.238.126.20
-  port: 9068
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: mwgRg9hRq3b4Qnwb
-- name: 🇱🇹 立陶宛 (Lithuania) 09 - dwt
-  server: 45.88.183.55
+  server: 82.24.145.123
   port: 443
   udp: true
   type: vless
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  uuid: 98ee4378-7ea1-4578-ba6d-c3bbe1d615bb
   tls: true
   reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-  servername: bdc5a0t.lt3.h1clayd.click
+    public-key: 6vRaxW5wgYF3lA90j71X9OWWIkLyCb7FgVz7NaitQmI
+    short-id: 392a64e80208ccbf
+  servername: ac41bet.lt1.hopnode.icu
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
@@ -85,7 +78,6 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 06 - dwt
   - 🇱🇹 立陶宛 (Lithuania) 07 - dwt
   - 🇱🇹 立陶宛 (Lithuania) 08 - dwt
-  - 🇱🇹 立陶宛 (Lithuania) 09 - dwt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -99,6 +91,5 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 06 - dwt
   - 🇱🇹 立陶宛 (Lithuania) 07 - dwt
   - 🇱🇹 立陶宛 (Lithuania) 08 - dwt
-  - 🇱🇹 立陶宛 (Lithuania) 09 - dwt
 rules:
 - MATCH,PROXIES
