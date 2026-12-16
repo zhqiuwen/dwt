@@ -6,10 +6,10 @@
     {
       "type": "shadowsocks",
       "tag": "🇲🇾 马来西亚 (Malaysia) 01 - dwt",
-      "server": "47.81.145.184",
-      "server_port": 443,
-      "method": "aes-256-cfb",
-      "password": "amazonskr05"
+      "server": "152.233.3.33",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "shadowsocks",
@@ -20,21 +20,12 @@
       "password": "amazonskr05"
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 03 - dwt",
-      "server": "152.233.3.33",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇲🇾 马来西亚 (Malaysia) 01 - dwt",
-        "🇲🇾 马来西亚 (Malaysia) 02 - dwt",
-        "🇲🇾 马来西亚 (Malaysia) 03 - dwt"
+        "🇲🇾 马来西亚 (Malaysia) 02 - dwt"
       ]
     },
     {
@@ -42,8 +33,7 @@
       "tag": "auto",
       "outbounds": [
         "🇲🇾 马来西亚 (Malaysia) 01 - dwt",
-        "🇲🇾 马来西亚 (Malaysia) 02 - dwt",
-        "🇲🇾 马来西亚 (Malaysia) 03 - dwt"
+        "🇲🇾 马来西亚 (Malaysia) 02 - dwt"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

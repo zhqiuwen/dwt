@@ -4,15 +4,19 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇧🇩 孟加拉 (Bangladesh) 01 - dwt
-  server: 158.173.247.66
-  port: 19999
+- name: 🇪🇪 爱沙尼亚 (Estonia) 01 - dwt
+  server: 104.19.229.21
+  port: 2095
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇩 孟加拉 (Bangladesh) 02 - dwt
-  server: 158.173.247.66
+  type: vless
+  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
+  network: httpupgrade
+  httpupgrade-opts:
+    path: /
+    headers:
+      Host: xn--alspeedtest.net.onlinewebsite24.ir
+- name: 🇪🇪 爱沙尼亚 (Estonia) 02 - dwt
+  server: 158.173.197.7
   port: 52014
   udp: true
   type: vless
@@ -29,14 +33,14 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇧🇩 孟加拉 (Bangladesh) 01 - dwt
-  - 🇧🇩 孟加拉 (Bangladesh) 02 - dwt
+  - 🇪🇪 爱沙尼亚 (Estonia) 01 - dwt
+  - 🇪🇪 爱沙尼亚 (Estonia) 02 - dwt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇧🇩 孟加拉 (Bangladesh) 01 - dwt
-  - 🇧🇩 孟加拉 (Bangladesh) 02 - dwt
+  - 🇪🇪 爱沙尼亚 (Estonia) 01 - dwt
+  - 🇪🇪 爱沙尼亚 (Estonia) 02 - dwt
 rules:
 - MATCH,PROXIES
