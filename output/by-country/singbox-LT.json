@@ -6,18 +6,31 @@
     {
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 01 - dwt",
-      "server": "195.238.126.20",
-      "server_port": 9001,
+      "server": "195.238.126.84",
+      "server_port": 9039,
       "method": "aes-256-cfb",
-      "password": "UkXRsXvR6buDMG2Y"
+      "password": "qYEN5HX4JKeVCdEC"
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇱🇹 立陶宛 (Lithuania) 02 - dwt",
-      "server": "195.238.126.20",
-      "server_port": 9002,
-      "method": "aes-256-cfb",
-      "password": "b8KkNDjEd5QqFyRm"
+      "server": "87.86.208.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
     },
     {
       "type": "shadowsocks",
@@ -28,54 +41,44 @@
       "password": "xaupMUvhptwxdDUg"
     },
     {
-      "type": "shadowsocks",
+      "type": "vmess",
       "tag": "🇱🇹 立陶宛 (Lithuania) 04 - dwt",
-      "server": "195.238.126.20",
-      "server_port": 9086,
-      "method": "aes-256-cfb",
-      "password": "37Z4TFCYhfxcpc9Q"
+      "server": "87.86.208.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
     },
     {
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 05 - dwt",
       "server": "195.238.126.20",
-      "server_port": 9011,
+      "server_port": 9002,
       "method": "aes-256-cfb",
-      "password": "M3t2ZEQcMGRWBjRa"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 06 - dwt",
-      "server": "195.238.126.20",
-      "server_port": 9078,
-      "method": "aes-256-cfb",
-      "password": "JCJpbRbQZNw9XFZG"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 07 - dwt",
-      "server": "195.238.126.20",
-      "server_port": 9045,
-      "method": "aes-256-cfb",
-      "password": "Lp27rqyJq72bZsqX"
+      "password": "b8KkNDjEd5QqFyRm"
     },
     {
       "type": "vless",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 08 - dwt",
-      "server": "82.24.145.123",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 06 - dwt",
+      "server": "lt.google-service765.com",
       "server_port": 443,
-      "uuid": "98ee4378-7ea1-4578-ba6d-c3bbe1d615bb",
+      "uuid": "7eea7347-c6dc-41e0-bf10-8dd0f750984e",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "ac41bet.lt1.hopnode.icu",
+        "server_name": "lt.google-service765.com",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "6vRaxW5wgYF3lA90j71X9OWWIkLyCb7FgVz7NaitQmI",
-          "short_id": "392a64e80208ccbf"
+          "fingerprint": "chrome"
         }
       }
     },
@@ -89,9 +92,7 @@
         "🇱🇹 立陶宛 (Lithuania) 03 - dwt",
         "🇱🇹 立陶宛 (Lithuania) 04 - dwt",
         "🇱🇹 立陶宛 (Lithuania) 05 - dwt",
-        "🇱🇹 立陶宛 (Lithuania) 06 - dwt",
-        "🇱🇹 立陶宛 (Lithuania) 07 - dwt",
-        "🇱🇹 立陶宛 (Lithuania) 08 - dwt"
+        "🇱🇹 立陶宛 (Lithuania) 06 - dwt"
       ]
     },
     {
@@ -103,9 +104,7 @@
         "🇱🇹 立陶宛 (Lithuania) 03 - dwt",
         "🇱🇹 立陶宛 (Lithuania) 04 - dwt",
         "🇱🇹 立陶宛 (Lithuania) 05 - dwt",
-        "🇱🇹 立陶宛 (Lithuania) 06 - dwt",
-        "🇱🇹 立陶宛 (Lithuania) 07 - dwt",
-        "🇱🇹 立陶宛 (Lithuania) 08 - dwt"
+        "🇱🇹 立陶宛 (Lithuania) 06 - dwt"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
