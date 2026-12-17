@@ -23,6 +23,17 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇭 泰国 (Thailand) 03 - dwt
+  server: web.ovpplay.com
+  port: 80
+  udp: true
+  type: vless
+  uuid: 4fa6dcd4-6060-491e-b7e4-b63f0f27870c
+  network: ws
+  ws-opts:
+    path: /nopro3
+    headers:
+      Host: d3ciygakk9ewrj.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 04 - dwt
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -41,6 +52,7 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 01 - dwt
   - 🇹🇭 泰国 (Thailand) 02 - dwt
   - 🇹🇭 泰国 (Thailand) 03 - dwt
+  - 🇹🇭 泰国 (Thailand) 04 - dwt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -49,5 +61,6 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 01 - dwt
   - 🇹🇭 泰国 (Thailand) 02 - dwt
   - 🇹🇭 泰国 (Thailand) 03 - dwt
+  - 🇹🇭 泰国 (Thailand) 04 - dwt
 rules:
 - MATCH,PROXIES
