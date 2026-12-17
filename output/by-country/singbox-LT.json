@@ -41,21 +41,45 @@
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 03 - dwt",
       "server": "195.238.126.20",
-      "server_port": 9078,
+      "server_port": 9068,
       "method": "aes-256-cfb",
-      "password": "JCJpbRbQZNw9XFZG"
+      "password": "mwgRg9hRq3b4Qnwb"
     },
     {
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 04 - dwt",
+      "server": "195.238.126.20",
+      "server_port": 9012,
+      "method": "aes-256-cfb",
+      "password": "xaupMUvhptwxdDUg"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 05 - dwt",
+      "server": "195.238.126.20",
+      "server_port": 9008,
+      "method": "aes-256-cfb",
+      "password": "y9VURyNzJWNRYEGQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 06 - dwt",
       "server": "195.238.126.20",
       "server_port": 9045,
       "method": "aes-256-cfb",
       "password": "Lp27rqyJq72bZsqX"
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 07 - dwt",
+      "server": "195.238.126.20",
+      "server_port": 9011,
+      "method": "aes-256-cfb",
+      "password": "M3t2ZEQcMGRWBjRa"
+    },
+    {
       "type": "vless",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 05 - dwt",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 08 - dwt",
       "server": "82.24.145.123",
       "server_port": 443,
       "uuid": "98ee4378-7ea1-4578-ba6d-c3bbe1d615bb",
@@ -74,26 +98,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 06 - dwt",
-      "server": "45.15.179.54",
-      "server_port": 443,
-      "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
-      "tls": {
-        "enabled": true,
-        "server_name": "bdc5a0t.lt4.h1clayd.click",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo",
-          "short_id": "0b7a02ad3ef5b4e3"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -103,7 +107,9 @@
         "🇱🇹 立陶宛 (Lithuania) 03 - dwt",
         "🇱🇹 立陶宛 (Lithuania) 04 - dwt",
         "🇱🇹 立陶宛 (Lithuania) 05 - dwt",
-        "🇱🇹 立陶宛 (Lithuania) 06 - dwt"
+        "🇱🇹 立陶宛 (Lithuania) 06 - dwt",
+        "🇱🇹 立陶宛 (Lithuania) 07 - dwt",
+        "🇱🇹 立陶宛 (Lithuania) 08 - dwt"
       ]
     },
     {
@@ -115,7 +121,9 @@
         "🇱🇹 立陶宛 (Lithuania) 03 - dwt",
         "🇱🇹 立陶宛 (Lithuania) 04 - dwt",
         "🇱🇹 立陶宛 (Lithuania) 05 - dwt",
-        "🇱🇹 立陶宛 (Lithuania) 06 - dwt"
+        "🇱🇹 立陶宛 (Lithuania) 06 - dwt",
+        "🇱🇹 立陶宛 (Lithuania) 07 - dwt",
+        "🇱🇹 立陶宛 (Lithuania) 08 - dwt"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

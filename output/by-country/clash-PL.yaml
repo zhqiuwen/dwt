@@ -6,11 +6,11 @@ log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - dwt
   server: 217.30.10.44
-  port: 9041
+  port: 9095
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: U6qnYRhfyDmn8sgn
+  password: N7j3pdTYkKmsy8CR
 - name: 🇵🇱 波兰 (Poland) 02 - dwt
   server: 217.30.10.44
   port: 9052
@@ -20,12 +20,89 @@ proxies:
   password: jt2ekBNc9HuVtm2a
 - name: 🇵🇱 波兰 (Poland) 03 - dwt
   server: 217.30.10.44
-  port: 9095
+  port: 9006
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: N7j3pdTYkKmsy8CR
+  password: FAdUvMJUq5vDgKEq
 - name: 🇵🇱 波兰 (Poland) 04 - dwt
+  server: 217.30.10.44
+  port: 9076
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: S2zDyyPcmZN2h8EC
+- name: 🇵🇱 波兰 (Poland) 05 - dwt
+  server: 217.30.10.44
+  port: 9041
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: U6qnYRhfyDmn8sgn
+- name: 🇵🇱 波兰 (Poland) 06 - dwt
+  server: 144.31.171.20
+  port: 443
+  udp: true
+  type: vless
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  tls: true
+  servername: pl2.omgcloud.ru
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇵🇱 波兰 (Poland) 07 - dwt
+  server: 178.95.224.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇵🇱 波兰 (Poland) 08 - dwt
+  server: 31.59.159.25
+  port: 443
+  udp: true
+  type: vless
+  uuid: c8d047d7-5818-4495-b1cb-99bf9e58cf68
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
+  client-fingerprint: ''
+- name: 🇵🇱 波兰 (Poland) 09 - dwt
+  server: 54.37.131.126
+  port: 80
+  udp: true
+  type: vmess
+  uuid: d6f852a4-7eee-4d79-bca6-824e52193ba1
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: google.whatsapp.snapp.torob.basalam.hesanid8.ir.
+- name: 🇵🇱 波兰 (Poland) 10 - dwt
+  server: 31.59.159.28
+  port: 443
+  udp: true
+  type: vless
+  uuid: a341fa62-790d-47d5-919d-33d7c183b9a1
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 11 - dwt
   server: 178.95.224.7
   port: 52014
   udp: true
@@ -38,7 +115,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 05 - dwt
+- name: 🇵🇱 波兰 (Poland) 12 - dwt
   server: 178.95.224.8
   port: 1270
   udp: true
@@ -49,135 +126,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 06 - dwt
-  server: 178.95.224.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 07 - dwt
-  server: 31.59.159.31
-  port: 443
-  udp: true
-  type: vless
-  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  servername: plk.milas.click
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 08 - dwt
-  server: 31.59.159.25
-  port: 443
-  udp: true
-  type: vless
-  uuid: 99da6992-4484-415b-b46f-6fd93b802bb6
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  servername: plk.milas.click
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 09 - dwt
-  server: 31.59.159.24
-  port: 443
-  udp: true
-  type: vless
-  uuid: f9817ce9-0df4-4440-b58f-62349e0a2b6c
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  servername: plk.milas.click
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 10 - dwt
-  server: 31.59.159.23
-  port: 443
-  udp: true
-  type: vless
-  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  servername: plk.milas.click
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 11 - dwt
-  server: 31.59.159.28
-  port: 443
-  udp: true
-  type: vless
-  uuid: a341fa62-790d-47d5-919d-33d7c183b9a1
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  servername: plk.milas.click
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 12 - dwt
-  server: 31.59.159.28
-  port: 443
-  udp: true
-  type: vless
-  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  servername: plk.milas.click
-  client-fingerprint: ''
 - name: 🇵🇱 波兰 (Poland) 13 - dwt
-  server: 144.31.171.12
+  server: 0dbe20t.pl9.pellwick.top
   port: 443
   udp: true
   type: vless
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  uuid: cd4d6821-8096-4f63-b853-9e587d72dadc
   tls: true
-  servername: pl2.omgcloud.ru
-  skip-cert-verify: false
+  reality-opts:
+    public-key: NZUxn8OHbUou4yBh1fE0XN1F2n6qjxYRh0P1AvUtDhM
+    short-id: a0b179dd8354b7b2
+  servername: 0dbe20t.pl9.pellwick.top
   client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
 - name: 🇵🇱 波兰 (Poland) 14 - dwt
-  server: 31.59.159.25
-  port: 443
-  udp: true
-  type: vless
-  uuid: c8d047d7-5818-4495-b1cb-99bf9e58cf68
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  servername: plk.milas.click
-  client-fingerprint: random
-- name: 🇵🇱 波兰 (Poland) 15 - dwt
-  server: 31.59.159.21
-  port: 443
-  udp: true
-  type: vless
-  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  servername: plk.milas.click
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 16 - dwt
   server: 150.251.113.34
   port: 443
   udp: true
@@ -209,8 +170,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 12 - dwt
   - 🇵🇱 波兰 (Poland) 13 - dwt
   - 🇵🇱 波兰 (Poland) 14 - dwt
-  - 🇵🇱 波兰 (Poland) 15 - dwt
-  - 🇵🇱 波兰 (Poland) 16 - dwt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -230,7 +189,5 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 12 - dwt
   - 🇵🇱 波兰 (Poland) 13 - dwt
   - 🇵🇱 波兰 (Poland) 14 - dwt
-  - 🇵🇱 波兰 (Poland) 15 - dwt
-  - 🇵🇱 波兰 (Poland) 16 - dwt
 rules:
 - MATCH,PROXIES
