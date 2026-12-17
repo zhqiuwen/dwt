@@ -23,17 +23,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇭 泰国 (Thailand) 03 - dwt
-  server: 8.213.215.69
-  port: 53612
-  udp: true
-  type: vmess
-  uuid: 7128f6c8-785b-4b6e-ea19-c54334e36341
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /111
-- name: 🇹🇭 泰国 (Thailand) 04 - dwt
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -52,7 +41,6 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 01 - dwt
   - 🇹🇭 泰国 (Thailand) 02 - dwt
   - 🇹🇭 泰国 (Thailand) 03 - dwt
-  - 🇹🇭 泰国 (Thailand) 04 - dwt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -61,6 +49,5 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 01 - dwt
   - 🇹🇭 泰国 (Thailand) 02 - dwt
   - 🇹🇭 泰国 (Thailand) 03 - dwt
-  - 🇹🇭 泰国 (Thailand) 04 - dwt
 rules:
 - MATCH,PROXIES
