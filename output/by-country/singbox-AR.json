@@ -20,12 +20,21 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇦🇷 阿根廷 (Argentina) 03 - dwt",
+      "server": "89.40.166.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇦🇷 阿根廷 (Argentina) 01 - dwt",
-        "🇦🇷 阿根廷 (Argentina) 02 - dwt"
+        "🇦🇷 阿根廷 (Argentina) 02 - dwt",
+        "🇦🇷 阿根廷 (Argentina) 03 - dwt"
       ]
     },
     {
@@ -33,7 +42,8 @@
       "tag": "auto",
       "outbounds": [
         "🇦🇷 阿根廷 (Argentina) 01 - dwt",
-        "🇦🇷 阿根廷 (Argentina) 02 - dwt"
+        "🇦🇷 阿根廷 (Argentina) 02 - dwt",
+        "🇦🇷 阿根廷 (Argentina) 03 - dwt"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

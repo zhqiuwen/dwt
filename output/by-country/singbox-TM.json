@@ -4,8 +4,24 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇹🇲 TM 01 - dwt",
+      "server": "212.60.154.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇹🇲 TM 02 - dwt",
+      "server": "212.60.154.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vmess",
+      "tag": "🇹🇲 TM 03 - dwt",
       "server": "212.60.154.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -18,7 +34,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇹🇲 TM 02 - dwt",
+      "tag": "🇹🇲 TM 04 - dwt",
       "server": "212.60.154.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -35,7 +51,9 @@
       "outbounds": [
         "auto",
         "🇹🇲 TM 01 - dwt",
-        "🇹🇲 TM 02 - dwt"
+        "🇹🇲 TM 02 - dwt",
+        "🇹🇲 TM 03 - dwt",
+        "🇹🇲 TM 04 - dwt"
       ]
     },
     {
@@ -43,7 +61,9 @@
       "tag": "auto",
       "outbounds": [
         "🇹🇲 TM 01 - dwt",
-        "🇹🇲 TM 02 - dwt"
+        "🇹🇲 TM 02 - dwt",
+        "🇹🇲 TM 03 - dwt",
+        "🇹🇲 TM 04 - dwt"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
