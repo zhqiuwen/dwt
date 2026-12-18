@@ -4,25 +4,25 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇳 CN 01 - dwt
-  server: 27.42.148.3
-  port: 22222
+- name: 🇲🇴 MO 01 - dwt
+  server: gzcmtj.alibabaapi6.com
+  port: 33028
   udp: true
-  type: vmess
-  uuid: eaaef743-5189-4ccb-bbe4-912a35cc5669
-  alterId: 0
-  cipher: auto
+  type: trojan
+  password: 847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1
+  sni: bing.com
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇳 CN 01 - dwt
+  - 🇲🇴 MO 01 - dwt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇳 CN 01 - dwt
+  - 🇲🇴 MO 01 - dwt
 rules:
 - MATCH,PROXIES

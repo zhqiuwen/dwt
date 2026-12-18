@@ -23,19 +23,8 @@ proxies:
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=
+  password: PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs=
 - name: 🇷🇺 俄罗斯 (Russia) 03 - dwt
-  server: 188.130.233.23
-  port: 8506
-  udp: true
-  type: vless
-  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
-  flow: xtls-rprx-vision
-  tls: true
-  servername: loravu.karzino-connected.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 04 - dwt
   server: 185.86.145.118
   port: 2053
   udp: true
@@ -50,19 +39,6 @@ proxies:
     path: /api/v2/events
     headers:
       Host: smallyak.com
-- name: 🇷🇺 俄罗斯 (Russia) 05 - dwt
-  server: 159.194.229.179
-  port: 443
-  udp: true
-  type: vless
-  uuid: 110bbb92-bdb1-4970-8989-7b2c6e5a1762
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno
-    short-id: '00000000'
-  servername: static.rutube.ru
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -71,8 +47,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - dwt
   - 🇷🇺 俄罗斯 (Russia) 02 - dwt
   - 🇷🇺 俄罗斯 (Russia) 03 - dwt
-  - 🇷🇺 俄罗斯 (Russia) 04 - dwt
-  - 🇷🇺 俄罗斯 (Russia) 05 - dwt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -81,7 +55,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - dwt
   - 🇷🇺 俄罗斯 (Russia) 02 - dwt
   - 🇷🇺 俄罗斯 (Russia) 03 - dwt
-  - 🇷🇺 俄罗斯 (Russia) 04 - dwt
-  - 🇷🇺 俄罗斯 (Russia) 05 - dwt
 rules:
 - MATCH,PROXIES
