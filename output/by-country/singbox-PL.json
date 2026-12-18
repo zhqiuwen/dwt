@@ -7,29 +7,21 @@
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 01 - dwt",
       "server": "217.30.10.44",
+      "server_port": 9052,
+      "method": "aes-256-cfb",
+      "password": "jt2ekBNc9HuVtm2a"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇵🇱 波兰 (Poland) 02 - dwt",
+      "server": "217.30.10.44",
       "server_port": 9071,
       "method": "aes-256-cfb",
       "password": "mENfxTFQpRKKh4As"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 (Poland) 02 - dwt",
-      "server": "217.30.10.44",
-      "server_port": 9062,
-      "method": "aes-256-cfb",
-      "password": "tkhHVxxfM2QErBWe"
-    },
-    {
-      "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 03 - dwt",
-      "server": "217.30.10.44",
-      "server_port": 9006,
-      "method": "aes-256-cfb",
-      "password": "FAdUvMJUq5vDgKEq"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 (Poland) 04 - dwt",
       "server": "217.30.10.44",
       "server_port": 9076,
       "method": "aes-256-cfb",
@@ -37,24 +29,32 @@
     },
     {
       "type": "shadowsocks",
+      "tag": "🇵🇱 波兰 (Poland) 04 - dwt",
+      "server": "217.30.10.44",
+      "server_port": 9006,
+      "method": "aes-256-cfb",
+      "password": "FAdUvMJUq5vDgKEq"
+    },
+    {
+      "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 05 - dwt",
       "server": "217.30.10.44",
-      "server_port": 9099,
+      "server_port": 9063,
       "method": "aes-256-cfb",
-      "password": "7heRqkPG3hg4UnRm"
+      "password": "aQqJbtwFGcCCaeL3"
     },
     {
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 06 - dwt",
       "server": "217.30.10.44",
-      "server_port": 9095,
+      "server_port": 9041,
       "method": "aes-256-cfb",
-      "password": "N7j3pdTYkKmsy8CR"
+      "password": "U6qnYRhfyDmn8sgn"
     },
     {
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 07 - dwt",
-      "server": "84.20.4.84",
+      "server": "178.95.224.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -63,41 +63,30 @@
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 08 - dwt",
       "server": "217.30.10.44",
-      "server_port": 9063,
+      "server_port": 9042,
       "method": "aes-256-cfb",
-      "password": "aQqJbtwFGcCCaeL3"
+      "password": "S7KwUu7yBy58S3Ga"
     },
     {
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 09 - dwt",
-      "server": "178.95.224.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "217.30.10.44",
+      "server_port": 9095,
+      "method": "aes-256-cfb",
+      "password": "N7j3pdTYkKmsy8CR"
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 10 - dwt",
-      "server": "144.31.171.20",
-      "server_port": 443,
-      "uuid": "743064d5-f1d6-4c04-bc2d-280eb047a750",
-      "tls": {
-        "enabled": true,
-        "server_name": "pl2.omgcloud.ru",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "grpc"
-      }
+      "server": "217.30.10.44",
+      "server_port": 9099,
+      "method": "aes-256-cfb",
+      "password": "7heRqkPG3hg4UnRm"
     },
     {
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 11 - dwt",
-      "server": "178.95.224.18",
+      "server": "84.20.4.84",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -105,57 +94,15 @@
     {
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 12 - dwt",
-      "server": "217.30.10.44",
-      "server_port": 9041,
-      "method": "aes-256-cfb",
-      "password": "U6qnYRhfyDmn8sgn"
+      "server": "178.95.224.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vmess",
       "tag": "🇵🇱 波兰 (Poland) 13 - dwt",
-      "server": "178.95.224.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 14 - dwt",
-      "server": "82.24.154.10",
-      "server_port": 443,
-      "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "c739cet.pl6.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI",
-          "short_id": "4fe1be6dc5eb3a59"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 (Poland) 15 - dwt",
-      "server": "217.30.10.44",
-      "server_port": 9052,
-      "method": "aes-256-cfb",
-      "password": "jt2ekBNc9HuVtm2a"
-    },
-    {
-      "type": "vmess",
-      "tag": "🇵🇱 波兰 (Poland) 16 - dwt",
-      "server": "178.95.224.6",
+      "server": "178.95.224.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -167,7 +114,40 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 17 - dwt",
+      "tag": "🇵🇱 波兰 (Poland) 14 - dwt",
+      "server": "144.31.171.1",
+      "server_port": 443,
+      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
+      "tls": {
+        "enabled": true,
+        "server_name": "pl2.omgcloud.ru",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ]
+      },
+      "transport": {
+        "type": "grpc"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇵🇱 波兰 (Poland) 15 - dwt",
+      "server": "54.37.131.126",
+      "server_port": 80,
+      "uuid": "d6f852a4-7eee-4d79-bca6-824e52193ba1",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "google.whatsapp.snapp.torob.basalam.hesanid8.ir."
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 16 - dwt",
       "server": "178.95.224.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -177,7 +157,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": ""
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -188,8 +168,8 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 18 - dwt",
-      "server": "79.182.72.87",
+      "tag": "🇵🇱 波兰 (Poland) 17 - dwt",
+      "server": "82.41.162.10",
       "server_port": 443,
       "uuid": "cd4d6821-8096-4f63-b853-9e587d72dadc",
       "tls": {
@@ -207,23 +187,49 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
+      "tag": "🇵🇱 波兰 (Poland) 18 - dwt",
+      "server": "178.95.224.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
       "tag": "🇵🇱 波兰 (Poland) 19 - dwt",
-      "server": "150.251.113.34",
+      "server": "178.95.224.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 20 - dwt",
+      "server": "82.24.154.10",
       "server_port": 443,
-      "uuid": "d7d724b5-17ce-4f3c-877d-dfbf0f07afa1",
+      "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "c739cet.pl6.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8",
-          "short_id": "150a627d15154cf2"
+          "public_key": "KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI",
+          "short_id": "4fe1be6dc5eb3a59"
         }
       }
     },
@@ -250,7 +256,8 @@
         "🇵🇱 波兰 (Poland) 16 - dwt",
         "🇵🇱 波兰 (Poland) 17 - dwt",
         "🇵🇱 波兰 (Poland) 18 - dwt",
-        "🇵🇱 波兰 (Poland) 19 - dwt"
+        "🇵🇱 波兰 (Poland) 19 - dwt",
+        "🇵🇱 波兰 (Poland) 20 - dwt"
       ]
     },
     {
@@ -275,7 +282,8 @@
         "🇵🇱 波兰 (Poland) 16 - dwt",
         "🇵🇱 波兰 (Poland) 17 - dwt",
         "🇵🇱 波兰 (Poland) 18 - dwt",
-        "🇵🇱 波兰 (Poland) 19 - dwt"
+        "🇵🇱 波兰 (Poland) 19 - dwt",
+        "🇵🇱 波兰 (Poland) 20 - dwt"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

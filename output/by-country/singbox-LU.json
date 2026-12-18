@@ -15,7 +15,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -27,7 +27,7 @@
     {
       "type": "vmess",
       "tag": "🇱🇺 卢森堡 (Luxembourg) 02 - dwt",
-      "server": "158.173.198.8",
+      "server": "158.173.198.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -40,7 +40,7 @@
     {
       "type": "vmess",
       "tag": "🇱🇺 卢森堡 (Luxembourg) 03 - dwt",
-      "server": "158.173.198.6",
+      "server": "158.173.198.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -74,7 +74,20 @@
     {
       "type": "vmess",
       "tag": "🇱🇺 卢森堡 (Luxembourg) 05 - dwt",
-      "server": "158.173.198.15",
+      "server": "158.173.198.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇱🇺 卢森堡 (Luxembourg) 06 - dwt",
+      "server": "158.173.198.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -93,7 +106,8 @@
         "🇱🇺 卢森堡 (Luxembourg) 02 - dwt",
         "🇱🇺 卢森堡 (Luxembourg) 03 - dwt",
         "🇱🇺 卢森堡 (Luxembourg) 04 - dwt",
-        "🇱🇺 卢森堡 (Luxembourg) 05 - dwt"
+        "🇱🇺 卢森堡 (Luxembourg) 05 - dwt",
+        "🇱🇺 卢森堡 (Luxembourg) 06 - dwt"
       ]
     },
     {
@@ -104,7 +118,8 @@
         "🇱🇺 卢森堡 (Luxembourg) 02 - dwt",
         "🇱🇺 卢森堡 (Luxembourg) 03 - dwt",
         "🇱🇺 卢森堡 (Luxembourg) 04 - dwt",
-        "🇱🇺 卢森堡 (Luxembourg) 05 - dwt"
+        "🇱🇺 卢森堡 (Luxembourg) 05 - dwt",
+        "🇱🇺 卢森堡 (Luxembourg) 06 - dwt"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

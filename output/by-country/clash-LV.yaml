@@ -18,18 +18,16 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇱🇻 拉脱维亚 (Latvia) 02 - dwt
-  server: 87.82.206.7
-  port: 52014
+  server: 87.82.206.17
+  port: 1270
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇱🇻 拉脱维亚 (Latvia) 03 - dwt
   server: 87.82.206.15
   port: 11371
@@ -42,46 +40,20 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇱🇻 拉脱维亚 (Latvia) 04 - dwt
-  server: 87.82.206.17
-  port: 1270
+  server: 87.82.206.7
+  port: 52014
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: ''
 - name: 🇱🇻 拉脱维亚 (Latvia) 05 - dwt
-  server: 185.135.86.175
-  port: 9086
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 37Z4TFCYhfxcpc9Q
-- name: 🇱🇻 拉脱维亚 (Latvia) 06 - dwt
-  server: 185.135.86.175
-  port: 9033
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: UTJA57ypk2XKQpnm
-- name: 🇱🇻 拉脱维亚 (Latvia) 07 - dwt
-  server: 185.135.86.175
-  port: 9007
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: kSPmvwdFzGMMW5pY
-- name: 🇱🇻 拉脱维亚 (Latvia) 08 - dwt
-  server: 185.135.86.175
-  port: 9036
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: hbtvgUz5uNYyB3Rf
-- name: 🇱🇻 拉脱维亚 (Latvia) 09 - dwt
-  server: 82.24.145.46
+  server: 82.24.154.98
   port: 443
   udp: true
   type: vless
@@ -92,7 +64,7 @@ proxies:
     short-id: 0b33dbeefa773325
   servername: e842det.lv1.hopnode.icu
   client-fingerprint: chrome
-- name: 🇱🇻 拉脱维亚 (Latvia) 10 - dwt
+- name: 🇱🇻 拉脱维亚 (Latvia) 06 - dwt
   server: 104.165.205.42
   port: 8443
   udp: true
@@ -100,13 +72,6 @@ proxies:
   password: 54d2f622-fd71-4f5f-8813-832b68f4ca3b
   sni: speedtestmark.com
   skip-cert-verify: true
-- name: 🇱🇻 拉脱维亚 (Latvia) 11 - dwt
-  server: 185.135.86.175
-  port: 9068
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: mwgRg9hRq3b4Qnwb
 proxy-groups:
 - name: PROXIES
   type: select
@@ -118,11 +83,6 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 04 - dwt
   - 🇱🇻 拉脱维亚 (Latvia) 05 - dwt
   - 🇱🇻 拉脱维亚 (Latvia) 06 - dwt
-  - 🇱🇻 拉脱维亚 (Latvia) 07 - dwt
-  - 🇱🇻 拉脱维亚 (Latvia) 08 - dwt
-  - 🇱🇻 拉脱维亚 (Latvia) 09 - dwt
-  - 🇱🇻 拉脱维亚 (Latvia) 10 - dwt
-  - 🇱🇻 拉脱维亚 (Latvia) 11 - dwt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -134,10 +94,5 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 04 - dwt
   - 🇱🇻 拉脱维亚 (Latvia) 05 - dwt
   - 🇱🇻 拉脱维亚 (Latvia) 06 - dwt
-  - 🇱🇻 拉脱维亚 (Latvia) 07 - dwt
-  - 🇱🇻 拉脱维亚 (Latvia) 08 - dwt
-  - 🇱🇻 拉脱维亚 (Latvia) 09 - dwt
-  - 🇱🇻 拉脱维亚 (Latvia) 10 - dwt
-  - 🇱🇻 拉脱维亚 (Latvia) 11 - dwt
 rules:
 - MATCH,PROXIES

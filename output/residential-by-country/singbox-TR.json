@@ -4,30 +4,26 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
-      "tag": "🇲🇴 MO 01 - dwt",
-      "server": "gzcmtj.alibabaapi6.com",
-      "server_port": 33028,
-      "password": "847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "bing.com",
-        "insecure": true
-      }
+      "type": "shadowsocks",
+      "tag": "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - dwt",
+      "server": "206.1.103.76",
+      "server_port": 1080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "wApgECv9idx-VpJcR6PbcQ"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇴 MO 01 - dwt"
+        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - dwt"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇴 MO 01 - dwt"
+        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - dwt"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
