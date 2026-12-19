@@ -16,7 +16,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇱🇰 斯里兰卡 (Sri Lanka) 02 - dwt
-  server: 172.64.155.209
+  server: 188.114.98.0
   port: 8080
   udp: true
   type: vless

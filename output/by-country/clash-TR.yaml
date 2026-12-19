@@ -19,6 +19,17 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇹🇷 土耳其 (Turkey) 03 - dwt
+  server: 168.222.66.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇹🇷 土耳其 (Turkey) 04 - dwt
   server: 168.222.66.16
   port: 52014
   udp: true
@@ -31,29 +42,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇹🇷 土耳其 (Turkey) 04 - dwt
-  server: 168.222.66.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇹🇷 土耳其 (Turkey) 05 - dwt
-  server: 168.222.66.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇷 土耳其 (Turkey) 06 - dwt
   server: 188.132.174.106
   port: 443
   udp: true
@@ -66,6 +55,24 @@ proxies:
     short-id: 35743ad235e9b7aa
   servername: 6eceedt.tr2.safetunn.shop
   client-fingerprint: chrome
+- name: 🇹🇷 土耳其 (Turkey) 06 - dwt
+  server: 168.222.66.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇹🇷 土耳其 (Turkey) 07 - dwt
+  server: 89.47.201.125
+  port: 6464
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: I2a_NSONeVOie_XwIv6nNs5aZrqFpGgM
 proxy-groups:
 - name: PROXIES
   type: select
@@ -77,6 +84,7 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 04 - dwt
   - 🇹🇷 土耳其 (Turkey) 05 - dwt
   - 🇹🇷 土耳其 (Turkey) 06 - dwt
+  - 🇹🇷 土耳其 (Turkey) 07 - dwt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -88,5 +96,6 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 04 - dwt
   - 🇹🇷 土耳其 (Turkey) 05 - dwt
   - 🇹🇷 土耳其 (Turkey) 06 - dwt
+  - 🇹🇷 土耳其 (Turkey) 07 - dwt
 rules:
 - MATCH,PROXIES
